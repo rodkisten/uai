@@ -281,16 +281,21 @@ export class AgentReporter {
   }
 
   cmdBlock(cmd, args = [], { maxLines = 3, width = 64 } = {}) {
-    const lineWidth = Math.max(40, Math.min(process.stdout.columns || width, 88) - 4);
-    const divider = `  ${ansi.dim(ansi.gray("·".repeat(lineWidth)))}`;
-    const tag = badge.run("RUN");
-    const padIndent = "       ";
-
     const formatArg = (arg) => {
       const str = String(arg ?? "");
       return /[\s"'$`\\]/.test(str) ? JSON.stringify(str) : str;
     };
     const tokens = [String(cmd), ...args.map(formatArg)];
+
+    if (isGitHubActions) {
+      this._writeLine(`\n  ${ansi.dim("→")} ${badge.run("RUN")} ${ansi.cyan(tokens.join(" "))}`);
+      return;
+    }
+
+    const lineWidth = Math.max(40, Math.min(process.stdout.columns || width, 88) - 4);
+    const divider = `  ${ansi.dim(ansi.gray("·".repeat(lineWidth)))}`;
+    const tag = badge.run("RUN");
+    const padIndent = "       ";
 
     const lines = [];
     let currentLine = "";
