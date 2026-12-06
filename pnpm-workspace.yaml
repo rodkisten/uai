@@ -2,3 +2,6 @@ packages:
   - packages/ci-utils
   - packages/logger
   - packages/summary
+minimumReleaseAgeExclude:
+  - '@rodkisten/code-standards@0.4.0 || 0.5.0'
+  - knip@6.52.0

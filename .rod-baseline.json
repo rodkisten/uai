@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "paths": [
+      "."
+    ],
+    "scanners": [
+      "ast",
+      "dependency-cruiser",
+      "jscpd",
+      "workflow-policy"
+    ],
+    "policyVersion": 1
+  },
+  "violations": [
+    {
+      "fingerprint": "[\"architecture/function-budget\",\"packages/summary/index.mjs\",\"function\",\"createSummaryWriter\"]",
+      "magnitude": 90
+    },
+    {
+      "fingerprint": "[\"architecture/function-budget\",\"registry/components/code-editor.tsx\",\"component\",\"CodeEditor\"]",
+      "magnitude": 419
+    },
+    {
+      "fingerprint": "[\"architecture/function-budget\",\"registry/components/code-editor.tsx\",\"function\",\"<anonymous>\"]",
+      "magnitude": 110
+    },
+    {
+      "fingerprint": "[\"architecture/component-exports\",\"registry/components/dock-panel.tsx\",\"component-export\",\"DockSearch\"]",
+      "magnitude": 4
+    },
+    {
+      "fingerprint": "[\"architecture/component-exports\",\"registry/components/dock-panel.tsx\",\"component-export\",\"DockOverlay\"]",
+      "magnitude": 4
+    },
+    {
+      "fingerprint": "[\"architecture/component-exports\",\"registry/components/dock-panel.tsx\",\"component-export\",\"DockPanel\"]",
+      "magnitude": 4
+    },
+    {
+      "fingerprint": "[\"architecture/function-budget\",\"registry/components/schema-form.tsx\",\"function\",\"<anonymous>\"]",
+      "magnitude": 124
+    },
+    {
+      "fingerprint": "[\"architecture/function-budget\",\"src/main.tsx\",\"component\",\"App\"]",
+      "magnitude": 169
+    },
+    {
+      "fingerprint": "[\"architecture/function-budget\",\"src/playground.tsx\",\"component\",\"Playground\"]",
+      "magnitude": 189
+    },
+    {
+      "fingerprint": "[\"dependency/no-unresolved\",\"eslint.config.mjs\",\"dependency\",\"typescript-eslint\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-unresolved\",\"packages/tests/ci-utils.test.mjs\",\"dependency\",\"@rodkisten/uai/ci\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-unresolved\",\"packages/tests/logger.test.mjs\",\"dependency\",\"@rodkisten/uai/logger\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-unresolved\",\"packages/tests/summary.test.mjs\",\"dependency\",\"@rodkisten/uai/ci\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-unresolved\",\"packages/tests/summary.test.mjs\",\"dependency\",\"@rodkisten/uai/summary\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-unresolved\",\"vitest.config.mjs\",\"dependency\",\"vitest/config\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-relative-cross-workspace\",\"packages/ci-utils/index.mjs\",\"dependency\",\"packages/logger/index.mjs\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"dependency/no-relative-cross-workspace\",\"packages/ci-utils/index.mjs\",\"dependency\",\"packages/summary/index.mjs\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/delete-me-component-metadata.yml\",\"workflow\",\"actions/setup-node\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/delete-me-component-metadata.yml\",\"workflow\",\"pnpm/action-setup\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/distribute.yml\",\"workflow\",\"actions/setup-node\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/quality.yml\",\"workflow\",\"actions/setup-node\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/quality.yml\",\"workflow\",\"pnpm/action-setup\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/release.yml\",\"workflow\",\"actions/setup-node\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/sync.yml\",\"workflow\",\"actions/setup-node\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/utils-smoke.yml\",\"workflow\",\"actions/setup-node\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"workflow/reuse-centralized-setup\",\".github/workflows/utils-smoke.yml\",\"workflow\",\"pnpm/action-setup\"]",
+      "magnitude": 1
+    },
+    {
+      "fingerprint": "[\"architecture/duplicate-code\",\"registry/components/schema-form.tsx\",\"duplication\",\"registry/components/schema-form.tsx\"]",
+      "magnitude": 14
+    }
+  ]
+}
