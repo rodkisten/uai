@@ -40,7 +40,7 @@
     "@radix-ui/react-dialog": "latest",
     "@radix-ui/react-switch": "latest",
     "@radix-ui/react-tabs": "latest",
-    "@rodkisten/code-standards": "0.5.0",
+    "@rodkisten/code-standards": "main",
     "@tailwindcss/vite": "^4.0.0",
     "@tanstack/react-router": "latest",
     "@types/node": "^24.0.0",

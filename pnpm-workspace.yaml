@@ -3,5 +3,5 @@ packages:
   - packages/logger
   - packages/summary
 minimumReleaseAgeExclude:
-  - '@rodkisten/code-standards@0.4.0 || 0.5.0'
+  - '@rodkisten/code-standards'
   - knip@6.52.0
