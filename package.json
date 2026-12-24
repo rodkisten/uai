@@ -42,7 +42,9 @@
     "ui:contracts:check": "node tooling/component-intelligence/contracts.mjs --check",
     "upstream:test": "node --test tooling/upstream-sync/*.test.mjs",
     "upstream:snapshot": "node tooling/upstream-sync/snapshots.mjs",
-    "upstream:plan": "node tooling/upstream-sync/plan.mjs"
+    "upstream:plan": "node tooling/upstream-sync/plan.mjs",
+    "upstream:map": "node tooling/upstream-sync/map-cli.mjs",
+    "upstream:review": "node tooling/upstream-sync/review-cli.mjs"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",

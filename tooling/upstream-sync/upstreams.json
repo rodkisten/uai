@@ -11,12 +11,21 @@
     "shadcn": {
       "repository": "https://github.com/shadcn-ui/ui.git",
       "strategy": "component-provenance",
-      "status": "mapping-required"
+      "status": "verified",
+      "defaultBranch": "main",
+      "verifiedSha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+      "license": "MIT",
+      "mappingPolicy": "candidate-only"
     },
     "tweakcn": {
       "repository": "https://github.com/jnsahaj/tweakcn.git",
       "strategy": "git-fork",
-      "status": "verification-required"
+      "status": "verified",
+      "defaultBranch": "main",
+      "verifiedSha": "a3b47b37cba97dd637de517aab52c45ec0f83456",
+      "license": "Apache-2.0",
+      "fork": "https://github.com/rodkisten/tweakcn",
+      "forkVerified": true
     }
   }
 }

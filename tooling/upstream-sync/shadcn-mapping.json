@@ -1,0 +1,1742 @@
+{
+  "schemaVersion": 1,
+  "upstream": "shadcn-ui/ui",
+  "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+  "mappings": [
+    {
+      "component": "button",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/button.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/button.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "6775e3bbd602a066a5344cbc21c2d6b4b20f4c64e266fab2da1c0c4bce2cb757",
+          "hash": "74f982d7ad7a764e3c95a519fc063a671e66ad758ea31dc89d747838e20c2487",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/button.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "8d42d347b658a5a67667ea04492e73c466149bb9882f1dbb68001937a27a4751",
+          "hash": "8bcff6f70522e6e6cb0ff67f050830ea1a93596403d2d9b035f3b543c7a42e2c",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/button.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "06cfe2ef6434c4cab1d10353d8e5ff13e0a3fc8e9eaef0c227b81d217e6cb63c",
+          "hash": "76c6abdf94fae4085fd6c50c97c7a99ec21240af187c63ea4b2e71551d33495f",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/button.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "29ac6f9f5c1f98e065da4e26962e5d419475fa100043d8e30086732c77d04d5a",
+          "hash": "8a78518401d4d776ddaa2a986d32ba0d124c98ec2324aa719ccbd3cbedcce325",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/button.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "660b2a54e4087c060b58fe8895e5a706d906a221f7cd5a20d2739152223c9889",
+          "hash": "79dd6f75f8136394442202d6b8b922fb269eaad0a5dba579397c9d5b41f893bb",
+          "rank": 1
+        },
+        {
+          "path": "packages/registry/test/fixtures/vite-with-tailwind/src/components/ui/button.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "ede660fe274ab421995ea6ddc6562bcc6dc7f9f9398948716d5899eddf2bd6d9",
+          "hash": "8cbdf75a4712d3e147001c8e718db544d4a5df28770c7828e9f02d89c1672dec",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "input",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/input.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/input.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "e885d99c438a671392252e82b484bba6212c7de3d9670a97f8c8d0bd15b19bf7",
+          "hash": "00213ec177e4556e69b6680128c18023d859a8e4eaf4106fbcf6abdc4f2c419b",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/input.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e2ff19af266c8678ed2dc4e8c711ab58396968ee32fcaef411ff4c85e4131d8e",
+          "hash": "b9596748b7238b5605f558474e9d50afc1535c5832c57134055e4bbde5fa804f",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/input.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1382b51e67fabc49ae24174a88d860a6bfd95359bcbc8a337488d6aec71ec861",
+          "hash": "df7e02c82048862d719d69c7b101de130e47f2448d3933f76317c3c853b8a01e",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/input.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "f8c93503d5f522fba007b7a42047187b222c3adcf0c2fd002600ecf3615d3246",
+          "hash": "d43f7bb0b9cd27525d1141df59ecd0d0994c79bb2557c788163b9225269d4807",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/input.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "3fb3cdb2f6679f734d0dc7cedba572a06f7b570ac03ca1e0cd6615ac6395ec58",
+          "hash": "0c9457181f6ddc80969bcf854e92c362903a55b6e889fbef3fd85343ecc4af5b",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "badge",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/badge.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/badge.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "b7899bf64a891c616690898587b972f771ae8ebb8b18a0434ef5e99d09db80e8",
+          "hash": "cad65ac68df79093dc7e9655a94cc60011a2f82b45fc42a0ad74a6e6323c4389",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/badge.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "4293f687dc92f99041a4f61e5d00692488c9e7d511d94b2afb20c9476f9c3e51",
+          "hash": "7771524b64abcdf8dd0d1a0dad02ae5dd78b6865ec69be6d19ff204e73302c64",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/badge.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "61a3f9e4b5d1840950885dbf189856704af06d1f929a8bafffea05de29be9ccc",
+          "hash": "7e3d99527690ba61aaa540c8305d5e148285907690c6c8e6caec589ad11bb3c8",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/badge.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "636af9e2f48a4545ead1253eaeea2a66e8892002ccbc0ebb86f0e1b05476031d",
+          "hash": "f65229fe567bedac2b9d741bed9abbd89e2502c705381e8009f0918686c59fd6",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/badge.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "1eac5373a2ebe469a3d356a6ea105d01738c7983e06a97cfef4a8aa154e90210",
+          "hash": "13a9380dfff853ee730c14a52df49f22aecd31f40f2998d7c1e7ec458b6e1650",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "label",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/label.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/label.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "db37e02e741a59914ba644c27f91521c239041d17d6489f8698d73b4f500437c",
+          "hash": "165c4ae2584ec47e5d64107cc8fd6d20d707ed4e24098d0dae67bfd43f6cd5aa",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/label.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7dd5fa00f459a00604dd5251fa3b4ec103181ffb32af7ead06286838ad97fc69",
+          "hash": "d11f6ddea1304473d829329f36238c164dbee9fe04c038fd169d70d352b75704",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/label.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7dd5fa00f459a00604dd5251fa3b4ec103181ffb32af7ead06286838ad97fc69",
+          "hash": "d11f6ddea1304473d829329f36238c164dbee9fe04c038fd169d70d352b75704",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/label.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "70279e3e407f3c9097cd021500f183fa51cbfe49402729fffb78468b403eac47",
+          "hash": "075c3ea03aec0f887b9b00c407e1de3b2969371059b9ba84ecd84908f24bdde2",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/label.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "367ce125fe3099112ca7db41e35ac2115601485d64dad8bbf0bc8783c786269d",
+          "hash": "344bde38b8531615dbf8e14af3895517c24d8ef6ce56ddeda7e2e6fe4b5d0c00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "separator",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/separator.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/separator.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "40c74a9b72f91ce32926980d285aa6b5df0ef7319b2387ef2dbc95a56342e5e4",
+          "hash": "9a80ff8c110e0c55489509f4f82ebcc929c0174b59544047147b7134f86a54e7",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/separator.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "f1d83ebdc14d83c677b4d7782f6620dffc7173decf633b9b94923d5a1da4f366",
+          "hash": "482ee8e50eaf1095fb6874ac18d430704820d2444a3944e1f93f7ab99e39a793",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/separator.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "f8e82957c3bc191ad11649d01de79b79a19e4afd2288ca4575a9f2c0c1f3b0f7",
+          "hash": "b5b5460e5337c2d5f361c1512001615b2e5eacb38c7449a4418bb9ddb47c4bba",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/separator.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "020d4c6be13e3a4b30872d8ab31c741ed82e050b10df390213adeb93d11a13e1",
+          "hash": "611d026f84c7d62bdc433bc1229d1ca843f98f9a371249a884730f48998b1467",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/separator.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "46e020da197157d664aed925ad013c19d5507f349c45f96b5d3855e1f66cb3c3",
+          "hash": "ad7d5403fe337160e41dbf04147896e448ae3a747b8d06660d627d74d60021bc",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "spinner",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/spinner.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/spinner.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d574ee23dacdf03f1d3c9c3a97ad69f7d6a6daad29a61d9a3e23212c3752bd38",
+          "hash": "494f71fd2733709d0e43be44e3353d9df215b370137af0195251cbdfdcc9e17b",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/spinner.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d574ee23dacdf03f1d3c9c3a97ad69f7d6a6daad29a61d9a3e23212c3752bd38",
+          "hash": "494f71fd2733709d0e43be44e3353d9df215b370137af0195251cbdfdcc9e17b",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/spinner.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d574ee23dacdf03f1d3c9c3a97ad69f7d6a6daad29a61d9a3e23212c3752bd38",
+          "hash": "494f71fd2733709d0e43be44e3353d9df215b370137af0195251cbdfdcc9e17b",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/spinner.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d574ee23dacdf03f1d3c9c3a97ad69f7d6a6daad29a61d9a3e23212c3752bd38",
+          "hash": "494f71fd2733709d0e43be44e3353d9df215b370137af0195251cbdfdcc9e17b",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/spinner.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "5a8d570e30d7a8244b100d6302bd401e764be5bf5f0d70dec08da4ba94de5bff",
+          "hash": "5d040fc49cb54c0296070644053b5a8840ddbfca89a430546bf308df3fffad65",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "skeleton",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/skeleton.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/skeleton.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "974cb07092f957e4d87af1659f5bdf18f9fb98e080fe11722c42131e466cc33c",
+          "hash": "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/skeleton.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "974cb07092f957e4d87af1659f5bdf18f9fb98e080fe11722c42131e466cc33c",
+          "hash": "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/skeleton.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "974cb07092f957e4d87af1659f5bdf18f9fb98e080fe11722c42131e466cc33c",
+          "hash": "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/skeleton.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "974cb07092f957e4d87af1659f5bdf18f9fb98e080fe11722c42131e466cc33c",
+          "hash": "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/skeleton.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "3624e9ad81d38bc214875fec0d9efeefaa136d3b97f9e614602fb3ab97078ff8",
+          "hash": "f51ce0fcd31e5c31437382e80ea0af94b4fc3d64221d27091d36824546780a43",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "card",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/card.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "34d9b72f58d8c48839879474c67559e043de0e1b296cac460243ea987256f2c9",
+          "hash": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "34d9b72f58d8c48839879474c67559e043de0e1b296cac460243ea987256f2c9",
+          "hash": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "34d9b72f58d8c48839879474c67559e043de0e1b296cac460243ea987256f2c9",
+          "hash": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "34d9b72f58d8c48839879474c67559e043de0e1b296cac460243ea987256f2c9",
+          "hash": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "4f1e9332515f771e9f33febd03db5ad938a4080a14d150fedbac95a069d21d51",
+          "hash": "ef8305b12c3112dab42a4708b41b1ebcc042fa5ab4c20f039da8d45b09ed5059",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "checkbox",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/checkbox.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/checkbox.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "cd6defb59d184758677b05172f4719878914f85a9134efb619a0df65e2ba6e9d",
+          "hash": "67d7935d6fd74b026cd464acd0c4f60dd8519667364b4ca2c584c0c486c72f3a",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/checkbox.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d4394592e739024e0688d427cdc52a4986ed169a3db5f93c8993e6314be6a7e2",
+          "hash": "bd74264abb104368774e95baa3246982052e74bc9f7e174982105d715fdb7c14",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/checkbox.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "20a4c2f885146a76cd7ade350dc3993686382774e1da4485bf3ee7cd2926a7ab",
+          "hash": "4dd2b8d1181fe7851a45e6f786413cf16565fcde9dc4e7caea5818d63f2fc415",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/checkbox.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "c4441e33572dca08d7b8cdf0598f76dd7d5d4b16a176bd79cdc29a0257215343",
+          "hash": "db28b6a3eaa854933af5e50522f158d5c9779dd87fe85c2b9611caf457379fc8",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/checkbox.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "8fd41cbf47a5ddd0c5b9516692d719cb6466f9a70e0ee0d5f520e1c84a548e75",
+          "hash": "ba0ac64064e2d8fa7299d53e9e84b9a4772fef8dd4cf6170c56d3030a1d69941",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "switch",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/switch.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/switch.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "e34e8290df9ef96f2366d124c7e8ddb0478c48ced1c40b4e985877f19d73c247",
+          "hash": "87aaf20b3209fabbcf0a9520c8b34733ddf2c91524c80ec72ed3dd3684f1bca3",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/switch.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "0133f83344db49095d430c773d0dcc7c4c479a7ad1089d76a5d3b6596d55f34a",
+          "hash": "b276029b57a613e457cdf3264c75cafe60bdf2c9093f564166ced3d66070e1b5",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/switch.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "423a7340c02c72e0aefecba2bec845fe76dcbc89c6e96d59e813175232a8c65e",
+          "hash": "b664dba8da5024488799fb472e964d98c3b03be40b0224b33697caa34d09b198",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/switch.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "fdbe1a1e71b6ff5935d7b4c9479eef6370886cd1ab80e85c924796c0ebb5e6ee",
+          "hash": "577d025fde90ebd77a9cbddc20ab03a48ea82d1e16d595c88bd912ecb93ec06a",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/switch.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "366c654ee115ca5dd6bea34e67c8daeadd2c8a0f167732a75dff27f00c2ff231",
+          "hash": "743676f33f823ffa8008bbd5eb94cb68e227599447d60e132a202291a395f8e4",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "textarea",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/textarea.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/textarea.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "21f0d90c774c285c22a8c41227f6a186de333566f3795210853fcb7db239bb38",
+          "hash": "522eb7b565500e9a38ada957dc86ef0a4b2273dca9af2cb92af45332e614a334",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/textarea.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7a6f2c7cba34f63605a38cdee98fdd71348b448247bff359cd82422c2abd746c",
+          "hash": "8f527c89dec40a9b372376dc93d2ebb149bfd82f209856d110ead1aabec19c6a",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/textarea.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7a6f2c7cba34f63605a38cdee98fdd71348b448247bff359cd82422c2abd746c",
+          "hash": "8f527c89dec40a9b372376dc93d2ebb149bfd82f209856d110ead1aabec19c6a",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/textarea.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7a6f2c7cba34f63605a38cdee98fdd71348b448247bff359cd82422c2abd746c",
+          "hash": "8f527c89dec40a9b372376dc93d2ebb149bfd82f209856d110ead1aabec19c6a",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/textarea.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "bd285f5e668fb5c3145e74eee939a5057170089f99ef766ec7f3b2636c53974c",
+          "hash": "5cafcfeeee29534f449387a16b585f5923d2faab1a0cdc50a874416b175f59ce",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "progress",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/progress.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/progress.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "60c8b3e5348a19825bc10c9d8cb1640d8ece9f3e28fa67ee5e90c7521e4ad050",
+          "hash": "00afc4c7f319f5f5e78c5e294250abc656e2f7e2839821b9e086555fbd91cd76",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/progress.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e315b638676192aa15ed7cbabc47178ab3b4cd7baa20f85ec8fea8bf21e09173",
+          "hash": "3037eb4fd45d538216a2aa12d32a2e2a70c4f90678440939e1cb9dc30c467a61",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/progress.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "6d2e3fc78cedc80ff82c08cb29880c7e9df38e5f3717508bd82e8df277619af1",
+          "hash": "507bab79d74484391049814b1459476eb1e4c061e99e20a7270f46e510609920",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/progress.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "f2f7306662f602231c63ee1cdd9d4245f0f0cf276690bead0609f0da4b031b08",
+          "hash": "0a6d7f4d245b2ed2f34b76708a2301121a9287279001a58db1bcf24c46a2d940",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/progress.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "dd592b4dfc83410cc81cf0cd17fd017210e76b347c6a7ff2036938b4e2d9884c",
+          "hash": "e012e1f7e6e66d11229d1233eccf91954edcd9179b418ff1d114dc651b86fd35",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "slider",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/slider.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/slider.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "7282f9b967a315900237b989160bb03e94e181ef47c0af909c2df9df7222a9fa",
+          "hash": "0255828e9c4477580d1428ae633f322434d2d652939272720d6980736465d712",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/slider.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "41ae5db88a82e5693af9a11de47b7bdfedca2edc4997ec26e86d549023e47966",
+          "hash": "bc583217a68d71c4e42222d1b1af68691593d73a2ba628aaac28add20e92a6f2",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/slider.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "24137a2d29c30786f0714908d8d7f232b183f92c841aa46897e3d5520adcad72",
+          "hash": "2d11a86268cf55a555c6e0ba490c9161159527e35a3966cf9d0d459fbfbb3b68",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/slider.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "ba0d4814fc7955116433f89260297ecbad143c4d85bcb441f77ab7043611fe11",
+          "hash": "c31235286ef436e5615a84587d8bc4a686705323939ccea347c5d9dfc3b710f6",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/slider.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "490282629166bfa3aa372a553659d8c80310484a3fa4cfa624e4a054052b1016",
+          "hash": "6a531f6182de6efec2c25d30a7626b66cbf11cf52d505e47f907124934f7188e",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "toggle",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/toggle.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/toggle.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "0ab00ed4d4b79ac1eb62d34bf81afd0bd5e779a522b5fb3f6cf588d7605b608c",
+          "hash": "b53df3a8d6ad7ae3853a5e72f8bbf11e39daababfc8b0e369347b355eb9af120",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/toggle.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "6c250a5ba62978164f4e0042bf475ac9ca741ecd57915f1ad123de13417ffc0d",
+          "hash": "0c17862bfbdc3f9c59ace9677226bc4316e71b289b49666536ac37409b2c6f30",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/toggle.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "3babe568fb23adf80cf0d92e210891ff9755f255735e0f67a4640d071c0cb7e3",
+          "hash": "e2badd54fdb8c16f7967b6ddfce782d7e44beda5b2d2468045564bc690fbea8d",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/toggle.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "aa288d2ec9e2025405bac68175c9da6992f7bcecf959d312291075d5f2b66dd9",
+          "hash": "c6365411414393d59a89694a3894202d8fbce4539caf2b03037f7b584d57a603",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/toggle.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "fe6c76b82699494bcd5b9d7ac8bd3b13dc1a977b14e8d746e4a5e9316c636a99",
+          "hash": "28ae7d72730890a3ba6c668fd511c63a358ad26534c2c25d5922748d47e1fa99",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "toggle-group",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/toggle-group.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/toggle-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "851c8eb24862eca9d4df28eafb0b1eb0df5f0ffdadfc45c9b9c866f022af1972",
+          "hash": "2562e00c69ad2ad15e4ce9fdbcf4c9cc42223b7ce7340db0ad3d203f23177c21",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/toggle-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7730c3931f52ff3c2b239ef762bd76aa8c43924cc33afaddf3b8c70f5ae142d5",
+          "hash": "6946ac25f24e71ed0ff53d8e2405e68ca1a9203a9b33bf33c0ddd1d854e20eb5",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/toggle-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "40c80ab8a87307efcd8e6b836e13cd4d942280a779da31c8f9f5e11445970a61",
+          "hash": "bb574f981de9e581604af13725ff0218e6afbbdda651bdc5e02fc2752e27219a",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/toggle-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1e6a015ba53bf33e88ed6883dbcbec227b01be7515c52c375f52ac88c0c92a47",
+          "hash": "7a731cd43691795476f607446f4cc2acf520ad1db7443baa7d4e903783cc2858",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/toggle-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "fdd6ec54550938b26fbbd77cb8d6d5b5c2879c4c3f58a8d0d9bfd76ef6a34334",
+          "hash": "45186473eaa30a966adf16e2b0aa0d16522425fda0658e2c85b8dcb1b62956ef",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "radio-group",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/radio-group.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/radio-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "39c7e784162b87b781fe27eeadebd6c0db1cab6ca99c72199b9c7e521cde5747",
+          "hash": "c27fecb49f924d324d8c3d1354434508be0b59f202878d9713b8c1af1ebf5afa",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/radio-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "8e6b031e34a516313a7524f33a2a708155f75c02efafe767bb2c2d9cb0494a5e",
+          "hash": "662dd64be47229a6e3801d2f1b091abcd9529e323bb9653781b9d73d9f2da215",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/radio-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "c30b4163609cb51c562962441017f39ee23983d65be91e0fc3f0e023e2a6a1d8",
+          "hash": "9e685ae7218c69ec80c7b5a34d2aa3f2470b8f552d9afbd7f51d98d18ada4803",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/radio-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "4299dc5032b8e4acbfe55235c99291fd07502c7b89c7c2df41c160753991ccae",
+          "hash": "0bcae30272e3d58beae4c4ec95a34af24cf38e44e9c09fe393fd238df8c17515",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "730f76c5e555c29bc2b479c361f6e5f9bc36adb90016dd4e59d52c80d48e7dda",
+          "hash": "cfc4f99ee68be2fbbd70de3ffad82e1462d5e8e0bb0aecfd190a4f5115325862",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "tabs",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/tabs.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/tabs.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "833a2168d1f0b64fd712274d6ad0ccc7148f613c14e5cca92dc6d2e788c90185",
+          "hash": "1eda25325a7aae9184224247d837b94f98f162d4f697740cc2b1bd53bd35cec6",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/tabs.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "6f6894e85b33caee1350774a6d2b21f65f92a4854e698c59bbea38179aeca4dd",
+          "hash": "9ab0c37a41594b5bf60751ee05c2c8f9a42cfa1558015607ef154c315afd3954",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/tabs.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "e946c64fcef90cb7be6ec4fc86c381074458410713e65b20c6b9902aa3c0ecfb",
+          "hash": "96ad5bec050c42dc755c8254c9d7408a04969df29ce5230d29196d1c64bff497",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/tabs.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "f707fc399f8fff0836ba0a7f4319c6ab08e14bb5399f011a4d11898bba889b87",
+          "hash": "ea806c6213783372361d507872c58df23b6d54244feeada28832526b716d316f",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/tabs.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "264fba634c6ece6b7108a097867f8829a78ae52176283e2c18d70fc397aa043a",
+          "hash": "e1df6e2f95ece373ca909c1d54b8ba8cf4c47dd425c1784bbb9a01c38dd0936b",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "collapsible",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/collapsible.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/collapsible.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "1db18d03e53fc361b5a0084e019dedbe3100994962b6a935627046df15e069c5",
+          "hash": "ead4349ff7b01d696ef89294a81d18ee1d3f732321398896462c834ab9b9e065",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/collapsible.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "50723a7d62b8b31a459105a0ed3875e5b6e0371ff31e3e462010ee6ed05e408d",
+          "hash": "45c7e65d7960b07e99cbacec399945ad2f8a1f484096e7b80c0199a776c699a1",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/collapsible.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "ed46fa66147255ac9a94b882e7227e62459d1fe1c9be746eb6db8365823978dc",
+          "hash": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/collapsible.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "5bf4494bde7be5fff1aca36464f11898022323dc39091148efc22531e1c5def9",
+          "hash": "f1cc2725e7a38ce24f2a2b2d703d7e1dcb163ab0bd0699cd7e652d9dd546b0c4",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/collapsible.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "ed46fa66147255ac9a94b882e7227e62459d1fe1c9be746eb6db8365823978dc",
+          "hash": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "table",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/table.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/table.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "3c47051563e8116bb082823bbc73833a8103685c7d8c972ebba4e4bc1bc135aa",
+          "hash": "138adfb5e7e8b93375a914d6fc22121f798f029d07f0ed2f52c15f35e805dd06",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/table.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1d580138a13be22149999a7a70ff8d518911683d60251b470c6b9dc1c10749d8",
+          "hash": "77d15e11fcf1fb2f5e1b814aa64868e7644bb59c5e1498ecb93bcbdca1c7a070",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/table.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1d580138a13be22149999a7a70ff8d518911683d60251b470c6b9dc1c10749d8",
+          "hash": "77d15e11fcf1fb2f5e1b814aa64868e7644bb59c5e1498ecb93bcbdca1c7a070",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/table.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1d580138a13be22149999a7a70ff8d518911683d60251b470c6b9dc1c10749d8",
+          "hash": "77d15e11fcf1fb2f5e1b814aa64868e7644bb59c5e1498ecb93bcbdca1c7a070",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/table.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1d293e82cc8d4d94169ec3aa02e5d76d5aa7edd91656132f6fc9593d438e39c8",
+          "hash": "bd1a9fc83a5a2149e504038e274bb7e5a0351af59f6896df52ac4d5b439695ac",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "empty",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/empty.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/empty.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e1cc30b7c3be51bab62a0cf90b6d9a02a3b08a91fcad041cce411126166bb956",
+          "hash": "05c419160ac0226973f6f00d7d8865dc46645a75ea0697138992cdbc736efec4",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/empty.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e1cc30b7c3be51bab62a0cf90b6d9a02a3b08a91fcad041cce411126166bb956",
+          "hash": "05c419160ac0226973f6f00d7d8865dc46645a75ea0697138992cdbc736efec4",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/empty.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e1cc30b7c3be51bab62a0cf90b6d9a02a3b08a91fcad041cce411126166bb956",
+          "hash": "05c419160ac0226973f6f00d7d8865dc46645a75ea0697138992cdbc736efec4",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/empty.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e1cc30b7c3be51bab62a0cf90b6d9a02a3b08a91fcad041cce411126166bb956",
+          "hash": "05c419160ac0226973f6f00d7d8865dc46645a75ea0697138992cdbc736efec4",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/empty.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "f649c3ad69c2a6571b97f7200c85fad1219a8be3813644e60ed849a9225947b8",
+          "hash": "54f529ccf72c18c4b5abd5586a7cf1f2a4c8d207aac366029d66ed095cb2965d",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "breadcrumb",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/breadcrumb.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/breadcrumb.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "286218b5a29a3d4391406c4b362a85c2a14f0e4ceaf84b6e3affff4bf3f067b3",
+          "hash": "006bb74f110ce68ff5a0bc4846616561aada5f1df8dac042a2c8aef80d55ab73",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/breadcrumb.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "9be0f17bc0042b5cadfb1360d6d3c1c347a7d58e0a286ac5b46e620a388f3809",
+          "hash": "8990ffeda8fd218d0cc3a7efec18fb1e97db8e6fb9dfb4d440399cda4a067025",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/breadcrumb.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "2531ed7cf8b60363a048ee17fc7001e2e9fdfd8df9bc9583b959d076631f0097",
+          "hash": "680902831bb5f875fc75b40a5245430dab620ccfab398c3ce37f09111fe8924c",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/breadcrumb.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "21f33ff98a604e686a82e0d470b40662d4aedbffaac49a8e00787f4971c73a51",
+          "hash": "52f34b981c3e6637b4f645991bc14aef2cf62a2c08957096c0a334ff6315f139",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/breadcrumb.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "5618e45b57a12ee82c0f08477b4bb4d5c927c09d435eb436567aad601317543a",
+          "hash": "c75fcd3d9e8470188bc0dd4b27a2b26fff3ad42b9c9c534a953dc090ae2cba33",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "button-group",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/button-group.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/button-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "95ac1b1e4140ac814db37902ce02c64e63ea4904606d970e6b98f2c345e4c94c",
+          "hash": "23c66d61df078fb1604fa7ba3ad8d16550adbb2243af36584bb94d62f014914f",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/button-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d5383538fa658542f50f191b3e9993391b27b63ee734feb2a4c140bfa5573120",
+          "hash": "0eea05ae4be99ebf25b026b41a09490cd00947b12b74f00147fa9a13d52f39b6",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/button-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "89e1fd7b7f826c703d92dc7e2e425a95435895990db6811a331782b9b79eb67d",
+          "hash": "d956eb461686e7492743af73c469d31417bb58251ec6aeb72b073ff7b787b247",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/button-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "398f2221d0cdd4fd1c24a0518eb58ba3554bf847d700cb62166c83a64f295de7",
+          "hash": "6c90b115735152d23bbbe4449ed8a443875e9dc7d36d4ad56a76080c4c7c88a5",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/button-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "1f773857df7c57a3584c7e61943250b8965ea69b7753b39bb931f8b9e2b985e9",
+          "hash": "a9ac862707ff8d78255f2696baf48f9a87d9e92e21eb476f8f9e9361313c1761",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "input-group",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/input-group.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/input-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "06f42eff244cf9e06b261961c86df8c01de6ddee4c607b20521a193a18f80747",
+          "hash": "f560ff23727006fc7790bef0f9dee2960e8eb00843f8644e9707f0c65582c9d6",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/input-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "ef5b2aba0df247b645998933660dcebce5cbc86d09a6bf755e929bf1b94749ab",
+          "hash": "b1ed344e05b4161c240fff21b6e224fcc61cbe35d5a3aaa997de02c8fb25e1fe",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/input-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d8ba2ba51263047435dc95545ace4dc7cdda48ea74d82263ceee8526ebcfb05a",
+          "hash": "1dc8da17e81c94abc4d7b84a48ecd519f6b24e3007c0f2cdb3d70bcf5a657e19",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/input-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "5fd2597c0b72c02c9c702faa8ff6c284cf5ee5a73f9b2ab17712a4a3e34daeab",
+          "hash": "33513c1027bbf1941f7ed3170780d11be186d1e44b2b8d5757c9003e855eb5ee",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/input-group.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "d54188f2c8fee51d1e367cc25fd6716e653c8475036c83480039887856447888",
+          "hash": "e379899ac50d6cabc9d9eb1668f265176951c62b1fe83a6f23ee97fe8074d526",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "item",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/item.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/item.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "42c3d49db4c86f012e67b4df0cb13cb478ec79c842a13eeb3fbe8ebf6dcc66aa",
+          "hash": "dcc8a3fbb7d58d32413b31b51d5ec636b9573c5ad3ebe258a3b4a03ec23670cc",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/item.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "07617f57b78f67cb14c0763133444f9b36259d4effe5ab84f9227c3b6b6aa4aa",
+          "hash": "24f60eb69fe9631d8e58fc4eddda0a12b20c20f079f64aae94c92f81085a8302",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/item.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "a05ea3a5e48dd80bc6a5891161db93b91d98131473408d69b78b6f9c6da328dc",
+          "hash": "4c2372a166d80652aff3d201ab8f997acf1bd174a5be613d42cf9e93faa5f849",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/item.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "3a2cdb10e48f54cff00b26e04000774479f1f352cfb36676c71ff84d7922df6d",
+          "hash": "289cbfec3e28db0832c4872e5290a5f6d39bd82251183302ed452c15d2fa0746",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/item.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "a9ff75c6f54fd61626d2ffa37387dff2b8cc9e1e4f543aaea96bd5a2fca11b5e",
+          "hash": "9ade8136f010284b7ec0142f52606616dd4b23798012e75a9fc6aac1fb2d792e",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "field",
+      "localFamily": "none",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/x3/components/ui/field.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/aria/ui/field.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "a7de082c15ed3a7d95d9c92e2132a8b45ae7c43fc2b607f8b8fcdbf33bdc9a39",
+          "hash": "1019104c41eaef8ffae109e2ece95be87a7a637e3a9bac049d7a9fb54bfb7275",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/base/ui/field.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "e292686163f7fa2e32240c6fcc0716ffa61a879b49f57f728c5dbc282b108277",
+          "hash": "e7305c507a3f777b0193045fdd5ebfb1c58020d3d8e0821cb9e8d19b203576b9",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/field.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "2f14ba22954254e1f6ccd1584577eedf7a6c6a4a34cb1229659c7984ed3c3894",
+          "hash": "afcc19444bd161b637a9a0bbc42199c4af281ca12babc34e49e5923fc0539f1b",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/field.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "01ddd672c8e0b167d4023d9a0524eee15ccac5068b9c64ca88bf8940dcd2199f",
+          "hash": "bb908d756643b6ef44e7e3d1445ca8b9dae4cd06bc5df7959ac8545ef3d2ca61",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/field.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "4ebda9ba60f809da28b094aae62776660bea0f22258a43b2d2889a6decbece70",
+          "hash": "4a4d17fcb933513f637f9f7e2daf5d8348f7de086b29738337dec7e6dd1819a0",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "component": "dialog",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/dialog.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/dialog.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "d101fc4616453254f5597f532b9c45d1f749647d2f68c7fe36d7c12878b81745",
+          "hash": "aba6df6cbf51a1edcc22e415a3a46a666fc8cb66729e47b3ed2ecd97f166adff",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/dialog.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "916a1e98d87cab164f68c958e593f56fb66ade917f8d982964fe7f630cd8d953",
+          "hash": "ff8a8e6b372e7eb06c931975d8ac1ea59d9271051ac178a62c95f6acae20bb35",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/dialog.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "9088a6bb42aee7ca36f3e0f23a532e6b0ba1386249f8d2c92bdf1d077eafad8e",
+          "hash": "71fb4e64866fa41cd770866c433342b3c469a1576d6cc7afe0b3b6cb3b06ae04",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/dialog.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "f9499639cbb6c909167e9f0a822b4a8964d5f16e3f4e3569e51535cbc99716f8",
+          "hash": "598f88c4c40784c3f0ed8fc76e98197bc5ef6e941afbce0c82535a328dc2882b",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/dialog.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "bf5cae3a6796edfb64dec5c1f3c4a7fb87da7be2d03dfab03143c68c7a45918e",
+          "hash": "2ade6074e5fad0a4eb171ead44c43d3301a3c83d186d7236fb1fdbea80ee556b",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "popover",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/popover.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/popover.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "47f0170563d560aceb3c9785270c8765f3eb1cb9dc7953d4a2fdb550e8272b8f",
+          "hash": "935bab728b60fd867384ebc6097d6a46c937423e015503e0251999b686f38bb7",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/popover.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "dbb6617c87d51a4cde8a7b323d8f98b385076f2e7f6c224da7bb852c7b3aab87",
+          "hash": "ff617496f63c49105c177be5c2d21a2e4174a5417c3d675179b21cf98854deea",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/popover.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "3ef31df9520614d1d313c20828b6566d78e0d20e775d722bdd8d7d373aff9cff",
+          "hash": "6cc31619ff458ec3d9685eb4ad127aa422841e1ec6758bddb0679db090aadf16",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/popover.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "4308fdbd8119f726d871af49fd0e19304938d07df7d5b6f60e5a15f1c3fe08cd",
+          "hash": "cb56f4340d915a082a522e0397784f801f360e7e07ed538cfa4dbe5f0a87014c",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/popover.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "1e8b2fc5f267803f719439c7b081f8d42606aef93829e3b8c7f6a2dee01a0328",
+          "hash": "3f99d3add6c9fa4f03721e81297ee10e1310785ee1d9d9d4c82a114d84ab0757",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "sheet",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/sheet.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/sheet.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "acf558f90e45002d1e5b15c46c36453cf751c0ab641a1577a2591380efec4cb4",
+          "hash": "5816119da5f3468b0b91d2c65bcf6befe1d769b7867e236b9f18db83908581cb",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/sheet.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "0ddc8f047220c197520d8f69ee5595bd6b0287f9baf3f852812048fc4b30ddc9",
+          "hash": "9120f139e46df8242946239a00ddb3de21638ddfc68bbfafce933b66807ec230",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/sheet.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "a8c1c8881755499b647be4ef37c55b1d32c2aac28009d1098020a58f825c3d66",
+          "hash": "0b90787b36db17aa84acc5c30d9df896eae06581955ed4f1d7ab28986e659aed",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/sheet.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "be03b4cff1509f95ab2ff40b5b93880bbf76e5914368cdb1658061ef8c030d8c",
+          "hash": "e56bd600704a3a4977a64e83f6561c31db00e2f79d249dad60300e0a63d1e5c7",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/sheet.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "1f5f657b52c542b33f0b2ef6a95954c797862884843a224f458b20352e0976ab",
+          "hash": "ea473d38a26a9b0b879e5a13139899ad45e9782e896b3fa205c7763a6c506876",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "select",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/select.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/select.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "b7966f10913fb1dc7014df3d04ac9725df6e24667b6436fb734ae924d21c2c9d",
+          "hash": "6348d30035b68867d5efffe9b0b1611718226bef9fdeef9554349d6b98252110",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/select.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "8388de60033087bab6b82ef2cbfe1f1b551b991f050ef6fdf26461f2092d51cb",
+          "hash": "9e662cbcb7177303d243076e86ce6b9c2a4c5c5ccff23350fcaae4bf140f9619",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/select.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "51c1c18062880252626c2377a537e2d001178ef0919cf2e3aadd7cdb0c8c952f",
+          "hash": "6e6ba85872b1b0f7286ee934adaadb8a18130d7ffb535e1f04f3505fa041428a",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/select.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "804f53c662f71d585d0874790cd5a9ca0d01199f4706a39d39e1c8d65b3670d0",
+          "hash": "a5d47f2cfb55035201613a653947a29f73e832dbe0e37a76537235fae64e7fce",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/select.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "1111dda352f627e6afd2b80310daf4e21b029c21a18712390e28ab21f153080e",
+          "hash": "962830436bd0b7ee50e556f0747e277d6a86869ed27d167516346b15f26309d8",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "tooltip",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/tooltip.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/tooltip.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "201849c0b9f8460c24d47e8b7c2980240d9276e92a3f8e1f505f41bb9fdfa2eb",
+          "hash": "dc5ec917d8276af9d66e7c951b0608d67c149bcb311072166bc8ce67ee2b7488",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/tooltip.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "90367e14f3d93b6e7063c09e92b29305bb0dc7db5e2d4b3d153d92c7f97ca0f1",
+          "hash": "4cc80f882fec4abad1512f0d35d330603d653169ac210b27c12de10a09458d64",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/tooltip.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "04dc8f9bec7e6836b7e4ba908630f3b9281867e9254ffa1f8018482784c4e5ff",
+          "hash": "25b33cd3bfd6046067259e476c3b5137b9f018c394d6ea51926accb8d6d5134a",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/tooltip.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "a5007139868356ac0d5397b3a221a8bae31f537bb5bfab979cb4df2dcf6b6c0d",
+          "hash": "4ce0330a2d7cc2803088357ff60c88f98ffc48c8f86a3940399c3730c7282673",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/tooltip.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "f9820735d0d9558b04947f91287b8027d54bc03b52866ca0eadced80956c6da2",
+          "hash": "611e4305879b2773eafe76bf3c5caa69d8e47367fd97887a71634a27828f4433",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "hover-card",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/hover-card.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/hover-card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "7889d9bd11529f3a575dbf0a9c9846c71fd939e365a691494f9a7df7ecaf5c40",
+          "hash": "9c1412f06a968da1a5f7fd6d30d0f615445ac8e48b04fcc40bd70c8dfdfc7cb5",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/hover-card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "10204c0ccbda5e771e376248a4787d04e77ae368abe560e60a75d89d2ceef4ec",
+          "hash": "0eb2672b0ac67f4a5f4f99d410f96a371745c8e7680f9d0192efae7b6d138ce0",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/hover-card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "543b31536e58a7bdd287bf70558e28c5149b243a27da91c0e0c5c54b4e9596f7",
+          "hash": "f0aacc7c3dd82ba251e6d624e700b8875032ac86c8fd6ec2ec6fa12916fb82b2",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/hover-card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "1a484ebd74bb5922b81bb35eedecedc312e1fa7cc71201ae04516f6f6a6974a2",
+          "hash": "334f1c4ab5b84e67598c6fc4a7f3b5d567d5986db2fea9ab22f158290a0679a5",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/hover-card.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "4991f7ca6bb8e2cd364c1f6f3f17652288117130ba8d97450b0c547b83cb07fc",
+          "hash": "73f59aa759656501ed615604ac3f2c04ba564acaea4529288fe3a487ad934953",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "dropdown-menu",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/dropdown-menu.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/dropdown-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "f6bf8c926e782f48249fc038b4dd1e513d7c87d5c52df264518dc3501e25904f",
+          "hash": "18c1829679694a9b9850afcabf1158a80ec3624fb5e03d0d4b13339b729e0503",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/dropdown-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "accca6ddb1967e9f18dfd886c0e13b7331bfefdff05e998da98324b6c0c2f943",
+          "hash": "50a583093755eb29800812b189860b10f3aac3f7d48a3be23abe59c73dbb551d",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/dropdown-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "897d26c6116439d85920673b8e63e7236cab74cf7c67e9872f1fef4b95caa951",
+          "hash": "f29f9046532435ec183482ad990ac282e5ecfc76af80a6352eaa500a5689c447",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/dropdown-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "a680234f248a2f0b20b41c05a605e575e756de746b48e0d94b3c2f431f2fd316",
+          "hash": "753139d7cc83281da1c85b8d51457326830b9412d139b855ee81b474c7f29f2f",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "e06fc9c64b3bbb9427f13875311859e913c80fb45cccb057c317d98d9f5c6618",
+          "hash": "d954efb735f13734751207ad22cb0cddd7f6ec53c59d16675d103dae08cb61fb",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "context-menu",
+      "localFamily": "base-ui",
+      "originalRepository": "mosaico",
+      "originalSha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+      "originalPath": "apps/studio/components/ui/context-menu.tsx",
+      "status": "candidate-review",
+      "historicalProvenanceVerified": false,
+      "candidates": [
+        {
+          "path": "apps/v4/registry/bases/base/ui/context-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "base-ui",
+          "fingerprint": "a625134296af62ff1db2cb4616f52ec759127fdd1e523881e45d97ef068dd7e1",
+          "hash": "e4359306eb2242681388aa1b3a541de49dce46c375db1593f8d3362f6bb023ca",
+          "rank": 2
+        },
+        {
+          "path": "apps/v4/registry/bases/aria/ui/context-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "6a03af354809d3d8c4f1152a36b30cae9ce8a117eb23f6c367c11a0d6d3cd403",
+          "hash": "e38986646bb2a666d68d8cfc737d9da172ff0e550463b1998d9080c2d7a3ce79",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/radix/ui/context-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "6de200ec8f78596189d5f497a35a274607b847aa5f281c5ae436adbffae03f31",
+          "hash": "4e8fdb4bd33132b7e61d45c318933552993c2360d52164338551159381ccf61f",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/bases/ui-sdk/ui/context-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "none",
+          "fingerprint": "7b010cd74a7300b227b8093b3de8a868d3057bd5c93f4d517f4c32dbe30548b8",
+          "hash": "f5f50a88c9a044b9ec6c2620037aed7f5bfa21bb90eac15f155fd69b891eb38b",
+          "rank": 1
+        },
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/context-menu.tsx",
+          "sha": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+          "family": "radix",
+          "fingerprint": "a61873663f020a11730b3e81d253549071a5294d59b0e89143810636b2468fc9",
+          "hash": "bcde5df1ed9887bb050f0badabfb5f79912eb53bdc883dbe6c003d05914d99a4",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "component": "code-editor",
+      "localFamily": "none",
+      "originalRepository": "uai",
+      "originalSha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+      "originalPath": "registry/components/code-editor.tsx",
+      "status": "unmapped",
+      "historicalProvenanceVerified": false,
+      "candidates": []
+    },
+    {
+      "component": "file-tree",
+      "localFamily": "none",
+      "originalRepository": "uai",
+      "originalSha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+      "originalPath": "registry/components/file-tree.tsx",
+      "status": "unmapped",
+      "historicalProvenanceVerified": false,
+      "candidates": []
+    },
+    {
+      "component": "object-inspector",
+      "localFamily": "none",
+      "originalRepository": "uai",
+      "originalSha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+      "originalPath": "registry/components/object-inspector.tsx",
+      "status": "unmapped",
+      "historicalProvenanceVerified": false,
+      "candidates": []
+    },
+    {
+      "component": "schema-form",
+      "localFamily": "radix",
+      "originalRepository": "uai",
+      "originalSha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+      "originalPath": "registry/components/schema-form.tsx",
+      "status": "unmapped",
+      "historicalProvenanceVerified": false,
+      "candidates": []
+    }
+  ],
+  "counts": {
+    "candidate-review": 33,
+    "unmapped": 4
+  }
+}
