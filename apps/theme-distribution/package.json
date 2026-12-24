@@ -4,12 +4,20 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "cf:types": "cf workers types --output generated/worker.d.ts",
+    "cf:dry-run": "cf deploy --prebuilt --dry-run",
+    "cf:deploy": "cf deploy --prebuilt --no-provision",
+    "dev": "vite dev",
+    "build": "cf build"
   },
   "dependencies": {
     "@rodkisten/uai-tokens": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "7.1.2"
+    "typescript": "7.1.2",
+    "cf": "1.2.0",
+    "@cloudflare/vite-plugin": "2.2.3",
+    "vite": "8.4.5"
   }
 }

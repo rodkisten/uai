@@ -5,3 +5,6 @@ dist/
 
 .turbo/
 apps/ladle/dist/
+
+apps/theme-distribution/.cloudflare/
+apps/theme-distribution/dist/
