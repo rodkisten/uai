@@ -82,6 +82,8 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm ui:test
       - run: pnpm --filter @rodkisten/uai-component-scanner typecheck
+      - run: pnpm ui:typecheck
+      - run: pnpm --filter @rodkisten/uai-ui test
       - run: pnpm build
       - uses: actions/upload-artifact@v4
         with:

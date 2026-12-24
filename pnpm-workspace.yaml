@@ -1,4 +1,6 @@
 packages:
+  - packages/tokens
+  - packages/ui
   - tooling/eslint-compat
   - packages/component-scanner
   - packages/ci-utils

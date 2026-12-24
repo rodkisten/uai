@@ -1,0 +1,227 @@
+[
+  {
+    "component": "button",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/button.tsx",
+    "sourceHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0",
+    "importedHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0",
+    "destination": "packages/ui/src/components/button.tsx"
+  },
+  {
+    "component": "input",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/input.tsx",
+    "sourceHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263",
+    "importedHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263",
+    "destination": "packages/ui/src/components/input.tsx"
+  },
+  {
+    "component": "badge",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/badge.tsx",
+    "sourceHash": "376b54f18ecd1fdf900c41882bb2143037b2c0b39d89feafddb9c37089f7f0e5",
+    "importedHash": "376b54f18ecd1fdf900c41882bb2143037b2c0b39d89feafddb9c37089f7f0e5",
+    "destination": "packages/ui/src/components/badge.tsx"
+  },
+  {
+    "component": "label",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/label.tsx",
+    "sourceHash": "c5e849e39c81d6c1e123f88a24a0a9daddf184b6a076b6ef1e9c3a34c778ef91",
+    "importedHash": "c5e849e39c81d6c1e123f88a24a0a9daddf184b6a076b6ef1e9c3a34c778ef91",
+    "destination": "packages/ui/src/components/label.tsx"
+  },
+  {
+    "component": "separator",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/separator.tsx",
+    "sourceHash": "de80118dced4a11b876a8009c36d4ed3e197ab9dbcdb5a14f6c3d8948163ed58",
+    "importedHash": "de80118dced4a11b876a8009c36d4ed3e197ab9dbcdb5a14f6c3d8948163ed58",
+    "destination": "packages/ui/src/components/separator.tsx"
+  },
+  {
+    "component": "spinner",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/spinner.tsx",
+    "sourceHash": "d8ff8cb260b459717be310206b4d99c0b64b423392310802ce8d10d1f23ff7c0",
+    "importedHash": "d8ff8cb260b459717be310206b4d99c0b64b423392310802ce8d10d1f23ff7c0",
+    "destination": "packages/ui/src/components/spinner.tsx"
+  },
+  {
+    "component": "skeleton",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/skeleton.tsx",
+    "sourceHash": "335c31b596ede04677158102adbc7c541998e708623815ac20f6ed4f59129564",
+    "importedHash": "335c31b596ede04677158102adbc7c541998e708623815ac20f6ed4f59129564",
+    "destination": "packages/ui/src/components/skeleton.tsx"
+  },
+  {
+    "component": "card",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/card.tsx",
+    "sourceHash": "c7d284ef8fb05655b10bd4e95553d74493b2fea005659f46d44ce87d42695c1e",
+    "importedHash": "c7d284ef8fb05655b10bd4e95553d74493b2fea005659f46d44ce87d42695c1e",
+    "destination": "packages/ui/src/components/card.tsx"
+  },
+  {
+    "component": "checkbox",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/checkbox.tsx",
+    "sourceHash": "cdd558134d5ea84e3855743600499a3e9efcda93fcc1aa58d087720d87de1795",
+    "importedHash": "cdd558134d5ea84e3855743600499a3e9efcda93fcc1aa58d087720d87de1795",
+    "destination": "packages/ui/src/components/checkbox.tsx"
+  },
+  {
+    "component": "switch",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/switch.tsx",
+    "sourceHash": "0c7ff050608bc75f3bfdbc47ca88d32c1bb1179dc633635c2a1f251060368a1c",
+    "importedHash": "0c7ff050608bc75f3bfdbc47ca88d32c1bb1179dc633635c2a1f251060368a1c",
+    "destination": "packages/ui/src/components/switch.tsx"
+  },
+  {
+    "component": "textarea",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/textarea.tsx",
+    "sourceHash": "95fc84ff241886ef1d678d13e6a86e232dfbf861bff88d9462254403d6c2077d",
+    "importedHash": "95fc84ff241886ef1d678d13e6a86e232dfbf861bff88d9462254403d6c2077d",
+    "destination": "packages/ui/src/components/textarea.tsx"
+  },
+  {
+    "component": "progress",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/progress.tsx",
+    "sourceHash": "733ea920f5aad93e751994ce81c94eaf19fde511fba3bafec31e989822faf722",
+    "importedHash": "733ea920f5aad93e751994ce81c94eaf19fde511fba3bafec31e989822faf722",
+    "destination": "packages/ui/src/components/progress.tsx"
+  },
+  {
+    "component": "slider",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/slider.tsx",
+    "sourceHash": "bff7304e3e1c0e7da9a3cf24a70a8bc54f5c4979d442dcc56c2362ed10b27931",
+    "importedHash": "bff7304e3e1c0e7da9a3cf24a70a8bc54f5c4979d442dcc56c2362ed10b27931",
+    "destination": "packages/ui/src/components/slider.tsx"
+  },
+  {
+    "component": "toggle",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/toggle.tsx",
+    "sourceHash": "41e878e696b9a3345f9399a8c71e93d27f51c06dedd2ad861bc95f7103c57d71",
+    "importedHash": "41e878e696b9a3345f9399a8c71e93d27f51c06dedd2ad861bc95f7103c57d71",
+    "destination": "packages/ui/src/components/toggle.tsx"
+  },
+  {
+    "component": "toggle-group",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/toggle-group.tsx",
+    "sourceHash": "6f848a4f681b1ad7b973b084e6da135d58261286f50b280b0baf39cf14a49be4",
+    "importedHash": "bf9dbb9e89787d1c2ce8edb29998613bc3b9bd7b5618a2c967f0dd5c195df767",
+    "destination": "packages/ui/src/components/toggle-group.tsx"
+  },
+  {
+    "component": "radio-group",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/radio-group.tsx",
+    "sourceHash": "2f0b49189446ebbc10695b85f04fde9237751722c70c8241284ddba50d514ba9",
+    "importedHash": "2f0b49189446ebbc10695b85f04fde9237751722c70c8241284ddba50d514ba9",
+    "destination": "packages/ui/src/components/radio-group.tsx"
+  },
+  {
+    "component": "tabs",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/tabs.tsx",
+    "sourceHash": "f6ccba96c72dda231a22ea0a88b43365c14eb9dc2a4f66f1b1d4926187e1da19",
+    "importedHash": "f6ccba96c72dda231a22ea0a88b43365c14eb9dc2a4f66f1b1d4926187e1da19",
+    "destination": "packages/ui/src/components/tabs.tsx"
+  },
+  {
+    "component": "collapsible",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/collapsible.tsx",
+    "sourceHash": "cf6333da05adc3d96abf7ce0928c0c9a3fe3c6df46f7771551220a9205c41975",
+    "importedHash": "cf6333da05adc3d96abf7ce0928c0c9a3fe3c6df46f7771551220a9205c41975",
+    "destination": "packages/ui/src/components/collapsible.tsx"
+  },
+  {
+    "component": "table",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/studio/components/ui/table.tsx",
+    "sourceHash": "77239066498ff81075f50b076cf1256ea2683cbe1847b2af2fb851b206c10f61",
+    "importedHash": "77239066498ff81075f50b076cf1256ea2683cbe1847b2af2fb851b206c10f61",
+    "destination": "packages/ui/src/components/table.tsx"
+  },
+  {
+    "component": "empty",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/studio/components/ui/empty.tsx",
+    "sourceHash": "81b7341ebd5bc7bfb01b1e7af6d7f6f0fa8ae755b8581c7996013e09c59cc55b",
+    "importedHash": "81b7341ebd5bc7bfb01b1e7af6d7f6f0fa8ae755b8581c7996013e09c59cc55b",
+    "destination": "packages/ui/src/components/empty.tsx"
+  },
+  {
+    "component": "breadcrumb",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/breadcrumb.tsx",
+    "sourceHash": "f56022228dd50eeb26677cd64edd8dbc71331edda75bfe05689c34f5619d8932",
+    "importedHash": "f56022228dd50eeb26677cd64edd8dbc71331edda75bfe05689c34f5619d8932",
+    "destination": "packages/ui/src/components/breadcrumb.tsx"
+  },
+  {
+    "component": "button-group",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/button-group.tsx",
+    "sourceHash": "723270925b7b0211510bab5896806c179ddcab4fe255c88548b77507418cbb48",
+    "importedHash": "e89a8b4fb0e24b0941cdb93af20bc03aa63a953d7bdb72c1743d263676d904ef",
+    "destination": "packages/ui/src/components/button-group.tsx"
+  },
+  {
+    "component": "input-group",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/input-group.tsx",
+    "sourceHash": "619115f9b2f1b5cd7c5b55b6ffb6da86f9b525793211603d3ebea27eb871f7e4",
+    "importedHash": "6216af4333f2fa724abc371b7c7daec573ead868cfcdb45569a6700da0fa5006",
+    "destination": "packages/ui/src/components/input-group.tsx"
+  },
+  {
+    "component": "item",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/item.tsx",
+    "sourceHash": "260d8fd1ad2737b898b67b2b5f367aaacf3bcb8b246c01af49b0db35e800f4f5",
+    "importedHash": "3be4773effa64e33986419d477e8318d77de14b976b0b803d01f7867e0abc7df",
+    "destination": "packages/ui/src/components/item.tsx"
+  },
+  {
+    "component": "field",
+    "repository": "mosaico",
+    "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+    "path": "apps/x3/components/ui/field.tsx",
+    "sourceHash": "57161acd69be864c67da168c275c0a8578ac08e2789134eaf946b410942f0cd9",
+    "importedHash": "fa6bb100ca4de2e27b64a9fc0deb252dd62b41d0f607c1134e7be0b0ec8d1841",
+    "destination": "packages/ui/src/components/field.tsx"
+  }
+]

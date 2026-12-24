@@ -29,7 +29,9 @@
     "turbo:check": "turbo run typecheck lint test --filter='./packages/*'",
     "turbo:build": "turbo run build",
     "ui:stage": "node tooling/component-audit/stage.mjs",
-    "ui:catalog": "node tooling/component-audit/catalog.mjs"
+    "ui:catalog": "node tooling/component-audit/catalog.mjs",
+    "ui:import": "node tooling/component-import/import.mjs",
+    "ui:typecheck": "pnpm --filter @rodkisten/uai-ui typecheck"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",
