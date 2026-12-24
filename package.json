@@ -44,7 +44,10 @@
     "upstream:snapshot": "node tooling/upstream-sync/snapshots.mjs",
     "upstream:plan": "node tooling/upstream-sync/plan.mjs",
     "upstream:map": "node tooling/upstream-sync/map-cli.mjs",
-    "upstream:review": "node tooling/upstream-sync/review-cli.mjs"
+    "upstream:review": "node tooling/upstream-sync/review-cli.mjs",
+    "theme:test": "vitest run --config packages/tokens/vitest.config.ts",
+    "theme:discover": "node tooling/theme-studio/discover.mjs",
+    "theme:typecheck": "tsc --noEmit -p packages/tokens/tsconfig.json"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",
