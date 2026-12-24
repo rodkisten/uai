@@ -7,7 +7,7 @@
     "sourceHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0",
     "importedHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0",
     "destination": "packages/ui/src/components/button.tsx",
-    "currentHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0"
+    "currentHash": "29cc56675f0c9a631bb738aa6b3880dbd4e795b9fe3d95ffa7355e61aae4a994"
   },
   {
     "component": "input",
@@ -17,7 +17,7 @@
     "sourceHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263",
     "importedHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263",
     "destination": "packages/ui/src/components/input.tsx",
-    "currentHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263"
+    "currentHash": "6379b9d3f770780a385ee3fcc5da69562ef2903196c6b9c749294cf35a9ca6d8"
   },
   {
     "component": "badge",

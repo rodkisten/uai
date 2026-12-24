@@ -10,6 +10,7 @@ function Preview({ children }: { children: ReactNode }) {
   const [density, setDensity] = useState<UaiDensity>("comfortable");
 
   const [portal, setPortal] = useState<HTMLDivElement | null>(null);
+  const [viewport, setViewport] = useState("fluid");
 
   return (
     <div
@@ -47,10 +48,35 @@ function Preview({ children }: { children: ReactNode }) {
             <option value="compact">Compact</option>
           </select>
         </label>
+
+        <label className="flex items-center gap-2">
+          Viewport
+          <select
+            className="rounded-md border border-border bg-card p-1"
+            value={viewport}
+            onChange={(event) => setViewport(event.target.value)}
+          >
+            <option value="fluid">Fluid</option>
+            <option value="390px">Mobile · 390</option>
+            <option value="768px">Tablet · 768</option>
+            <option value="1280px">Desktop · 1280</option>
+          </select>
+        </label>
       </div>
 
       <UaiProvider density={density} portalContainer={portal}>
-        <main className="p-6">{children}</main>
+        <div className="overflow-x-auto p-3">
+          <main
+            className="mx-auto min-h-64 max-w-full rounded-lg border border-border p-4"
+            style={{
+              width: viewport === "fluid" ? "100%" : viewport,
+              maxWidth: viewport === "fluid" ? "100%" : "none",
+            }}
+          >
+            {children}
+          </main>
+        </div>
+
         <div ref={setPortal} />
       </UaiProvider>
     </div>

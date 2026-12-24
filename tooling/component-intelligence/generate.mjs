@@ -36,6 +36,11 @@ function persist(path, content) {
 }
 
 function persistStory(path, content) {
+  assert(
+    path.endsWith(".stories.generated.tsx"),
+    `Invalid generated story destination: ${path}`,
+  );
+
   if (existsSync(path)) {
     assert(
       readFileSync(path, "utf8").startsWith(generatedHeader),
@@ -102,9 +107,7 @@ const manifest = [
       `export { VariantMatrix as ${entry.name.replace(
         /-/g,
         "_",
-      )} } from "../../../../packages/ui/src/components/${
-        entry.name
-      }.stories.generated";`,
+      )} } from "@rodkisten/uai-ui/stories/${entry.name}";`,
   ),
   "",
 ].join("\n");

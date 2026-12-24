@@ -102,8 +102,8 @@
     },
     {
       "filename": "button.tsx",
-      "sourceHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0",
-      "astHash": "f3b1459c856e212df93186ea8a4b531f5e15cfdfb8b70f2762acb500d9933832",
+      "sourceHash": "29cc56675f0c9a631bb738aa6b3880dbd4e795b9fe3d95ffa7355e61aae4a994",
+      "astHash": "67a2f8bc4a35f9aa1027a318f1b3aca72b35460296f466e25ca32aef153768f6",
       "imports": [
         "@base-ui/react/button",
         "class-variance-authority",
@@ -125,7 +125,9 @@
       "tokens": [
         "--foreground",
         "--radius-md",
-        "--secondary"
+        "--secondary",
+        "--uai-control-height",
+        "--uai-control-padding"
       ],
       "primitives": [
         "@base-ui/react/button"
@@ -802,8 +804,8 @@
     },
     {
       "filename": "input.tsx",
-      "sourceHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263",
-      "astHash": "e8a86184729228fe130ec30b778d4657e0ea92a86531e26ad99702e46be09a6a",
+      "sourceHash": "6379b9d3f770780a385ee3fcc5da69562ef2903196c6b9c749294cf35a9ca6d8",
+      "astHash": "28150e8550ffa876f7f999ead3cd03264a475e839fa86e502c2dab325ff387dd",
       "imports": [
         "@base-ui/react/input",
         "cn",
@@ -820,7 +822,9 @@
         "props",
         "type"
       ],
-      "tokens": [],
+      "tokens": [
+        "--uai-control-height"
+      ],
       "primitives": [
         "@base-ui/react/input"
       ],

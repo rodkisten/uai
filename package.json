@@ -37,7 +37,9 @@
     "ladle:typecheck": "pnpm --filter @rodkisten/uai-ladle typecheck",
     "ui:stories": "node tooling/component-intelligence/generate.mjs",
     "ui:stories:check": "node tooling/component-intelligence/generate.mjs --check",
-    "ui:stories:test": "pnpm --filter @rodkisten/uai-story-generator test"
+    "ui:stories:test": "pnpm --filter @rodkisten/uai-story-generator test",
+    "ui:contracts": "node tooling/component-intelligence/contracts.mjs",
+    "ui:contracts:check": "node tooling/component-intelligence/contracts.mjs --check"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",

@@ -1,0 +1,2297 @@
+{
+  "schemaVersion": 1,
+  "analysis": "syntactic",
+  "components": [
+    {
+      "name": "badge",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Badge",
+          "description": "",
+          "parameters": [
+            {
+              "type": "useRender.ComponentProps<\"span\"> & VariantProps<typeof badgeVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Breadcrumb",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"nav\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "BreadcrumbList",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"ol\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "BreadcrumbItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"li\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "BreadcrumbLink",
+          "description": "",
+          "parameters": [
+            {
+              "type": "useRender.ComponentProps<\"a\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "BreadcrumbPage",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"span\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "BreadcrumbSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"li\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "BreadcrumbEllipsis",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"span\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Button",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ButtonPrimitive.Props & VariantProps<typeof buttonVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\"",
+            "size": "\"default\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "button-group",
+      "contracts": [],
+      "components": [
+        {
+          "name": "ButtonGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & VariantProps<typeof buttonGroupVariants>"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ButtonGroupText",
+          "description": "",
+          "parameters": [
+            {
+              "type": "useRender.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ButtonGroupSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof Separator>"
+            }
+          ],
+          "defaults": {
+            "orientation": "\"vertical\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Card",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & { size?: \"default\" | \"sm\" }"
+            }
+          ],
+          "defaults": {
+            "size": "\"default\""
+          }
+        },
+        {
+          "name": "CardHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CardTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CardDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CardAction",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CardContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CardFooter",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Checkbox",
+          "description": "",
+          "parameters": [
+            {
+              "type": "CheckboxPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "code-editor",
+      "contracts": [
+        {
+          "name": "CodeEditorLanguage",
+          "description": "",
+          "properties": []
+        },
+        {
+          "name": "CodeEditorProps",
+          "description": "",
+          "properties": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "onChange",
+              "type": "(value: string) => void",
+              "required": true,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "disabled",
+              "type": "boolean",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "placeholder",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "script",
+              "type": "boolean",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "expression",
+              "type": "boolean",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "suggestions",
+              "type": "string[]",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "ariaLabel",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "completionDescription",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "language",
+              "type": "CodeEditorLanguage",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "extensions",
+              "type": "readonly Extension[]",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "theme",
+              "type": "\"dark\" | \"light\"",
+              "required": false,
+              "description": "",
+              "options": [
+                "dark",
+                "light"
+              ]
+            },
+            {
+              "name": "onViewReady",
+              "type": "(view: EditorView | null) => void",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "toolbar",
+              "type": "boolean",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "lineWrapping",
+              "type": "boolean",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "tabSize",
+              "type": "number",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "lintSource",
+              "type": "(\n    view: EditorView,\n  ) => readonly Diagnostic[] | Promise<readonly Diagnostic[]>",
+              "required": false,
+              "description": "",
+              "options": []
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "name": "CodeEditor",
+          "description": "",
+          "parameters": [
+            {
+              "type": "CodeEditorProps"
+            }
+          ],
+          "defaults": {
+            "disabled": "false",
+            "placeholder": "\"\"",
+            "script": "false",
+            "expression": "false",
+            "suggestions": "[]",
+            "ariaLabel": "\"Code editor\"",
+            "completionDescription": "\"Context reference\"",
+            "extensions": "EMPTY_EXTENSIONS",
+            "theme": "\"dark\"",
+            "toolbar": "false",
+            "lineWrapping": "true",
+            "tabSize": "2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Collapsible",
+          "description": "",
+          "parameters": [
+            {
+              "type": "CollapsiblePrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CollapsibleTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "CollapsiblePrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "CollapsibleContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "CollapsiblePrimitive.Panel.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "context-menu",
+      "contracts": [],
+      "components": [
+        {
+          "name": "ContextMenu",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuPortal",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Portal.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Popup.Props &\n  Pick<\n    ContextMenuPrimitive.Positioner.Props,\n    \"align\" | \"alignOffset\" | \"side\" | \"sideOffset\"\n  >"
+            }
+          ],
+          "defaults": {
+            "align": "\"start\"",
+            "alignOffset": "4",
+            "side": "\"right\"",
+            "sideOffset": "0"
+          }
+        },
+        {
+          "name": "ContextMenuGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Group.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuLabel",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.GroupLabel.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Item.Props & {\n  inset?: boolean;\n  variant?: \"default\" | \"destructive\";\n}"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\""
+          }
+        },
+        {
+          "name": "ContextMenuSub",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.SubmenuRoot.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuSubTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.SubmenuTrigger.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuSubContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof ContextMenuContent>"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuCheckboxItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.CheckboxItem.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuRadioGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.RadioGroup.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuRadioItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.RadioItem.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ContextMenuPrimitive.Separator.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ContextMenuShortcut",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"span\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Dialog",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogPortal",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Portal.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogClose",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Close.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogOverlay",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Backdrop.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Popup.Props & {\n  showCloseButton?: boolean;\n}"
+            }
+          ],
+          "defaults": {
+            "showCloseButton": "true"
+          }
+        },
+        {
+          "name": "DialogHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogFooter",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & {\n  showCloseButton?: boolean;\n}"
+            }
+          ],
+          "defaults": {
+            "showCloseButton": "false"
+          }
+        },
+        {
+          "name": "DialogTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Title.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DialogDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "DialogPrimitive.Description.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "contracts": [],
+      "components": [
+        {
+          "name": "DropdownMenu",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuPortal",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Portal.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Popup.Props &\n  Pick<\n    MenuPrimitive.Positioner.Props,\n    \"align\" | \"alignOffset\" | \"side\" | \"sideOffset\"\n  > & {\n    surface?: \"glass\" | \"solid\";\n  }"
+            }
+          ],
+          "defaults": {
+            "align": "\"start\"",
+            "alignOffset": "0",
+            "side": "\"bottom\"",
+            "sideOffset": "4",
+            "surface": "\"glass\""
+          }
+        },
+        {
+          "name": "DropdownMenuGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Group.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuLabel",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.GroupLabel.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Item.Props & {\n  inset?: boolean;\n  variant?: \"default\" | \"destructive\";\n}"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\""
+          }
+        },
+        {
+          "name": "DropdownMenuSub",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.SubmenuRoot.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuSubTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.SubmenuTrigger.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuSubContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof DropdownMenuContent>"
+            }
+          ],
+          "defaults": {
+            "align": "\"start\"",
+            "alignOffset": "-3",
+            "side": "\"right\"",
+            "sideOffset": "0"
+          }
+        },
+        {
+          "name": "DropdownMenuCheckboxItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.CheckboxItem.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuRadioGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.RadioGroup.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuRadioItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.RadioItem.Props & {\n  inset?: boolean;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "MenuPrimitive.Separator.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "DropdownMenuShortcut",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"span\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Empty",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "EmptyHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "EmptyMedia",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & VariantProps<typeof emptyMediaVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\""
+          }
+        },
+        {
+          "name": "EmptyTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "EmptyDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"p\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "EmptyContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "contracts": [],
+      "components": [
+        {
+          "name": "FieldSet",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"fieldset\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "FieldLegend",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"legend\"> & { variant?: \"legend\" | \"label\" }"
+            }
+          ],
+          "defaults": {
+            "variant": "\"legend\""
+          }
+        },
+        {
+          "name": "FieldGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "Field",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & VariantProps<typeof fieldVariants>"
+            }
+          ],
+          "defaults": {
+            "orientation": "\"vertical\""
+          }
+        },
+        {
+          "name": "FieldContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "FieldLabel",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof Label>"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "FieldTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "FieldDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"p\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "FieldSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & {\n  children?: React.ReactNode;\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "FieldError",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & {\n  errors?: Array<{ message?: string } | undefined>;\n}"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "file-tree",
+      "contracts": [
+        {
+          "name": "FileTreeProps",
+          "description": "",
+          "properties": [
+            {
+              "name": "nodes",
+              "type": "FileTreeNode[]",
+              "required": true,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "selected",
+              "type": "ReadonlySet<string>",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "onSelect",
+              "type": "(path: string) => void",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "current",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "query",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "loadFolder",
+              "type": "(node: FileTreeNode) => Promise<FileTreeNode[]>",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "href",
+              "type": "(node: FileTreeNode) => string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "onOpen",
+              "type": "(node: FileTreeNode) => void",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "renderActions",
+              "type": "(node: FileTreeNode) => ReactNode",
+              "required": false,
+              "description": "",
+              "options": []
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "name": "FileTree",
+          "description": "",
+          "parameters": [
+            {
+              "type": "FileTreeProps"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "Row",
+          "description": "",
+          "parameters": [
+            {
+              "type": "FileTreeProps & { node: FileTreeNode; depth: number }"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "contracts": [],
+      "components": [
+        {
+          "name": "HoverCard",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PreviewCardPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "HoverCardTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PreviewCardPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "HoverCardContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PreviewCardPrimitive.Popup.Props &\n  Pick<\n    PreviewCardPrimitive.Positioner.Props,\n    \"align\" | \"alignOffset\" | \"side\" | \"sideOffset\"\n  >"
+            }
+          ],
+          "defaults": {
+            "side": "\"bottom\"",
+            "sideOffset": "4",
+            "align": "\"center\"",
+            "alignOffset": "4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Input",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"input\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "input-group",
+      "contracts": [],
+      "components": [
+        {
+          "name": "InputGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "InputGroupAddon",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & VariantProps<typeof inputGroupAddonVariants>"
+            }
+          ],
+          "defaults": {
+            "align": "\"inline-start\""
+          }
+        },
+        {
+          "name": "InputGroupButton",
+          "description": "",
+          "parameters": [
+            {
+              "type": "Omit<React.ComponentProps<typeof Button>, \"size\" | \"type\"> &\n  VariantProps<typeof inputGroupButtonVariants> & {\n    type?: \"button\" | \"submit\" | \"reset\";\n  }"
+            }
+          ],
+          "defaults": {
+            "type": "\"button\"",
+            "variant": "\"ghost\"",
+            "size": "\"xs\""
+          }
+        },
+        {
+          "name": "InputGroupText",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"span\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "InputGroupInput",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"input\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "InputGroupTextarea",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"textarea\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "item",
+      "contracts": [],
+      "components": [
+        {
+          "name": "ItemGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ItemSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof Separator>"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "Item",
+          "description": "",
+          "parameters": [
+            {
+              "type": "useRender.ComponentProps<\"div\"> & VariantProps<typeof itemVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\"",
+            "size": "\"default\""
+          }
+        },
+        {
+          "name": "ItemMedia",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\"> & VariantProps<typeof itemMediaVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\""
+          }
+        },
+        {
+          "name": "ItemContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ItemTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ItemDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"p\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ItemActions",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ItemHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ItemFooter",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Label",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"label\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "object-inspector",
+      "contracts": [],
+      "components": [
+        {
+          "name": "ObjectInspector",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ObjectInspectorProps"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "InspectorNode",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ObjectInspectorProps & { ancestors: readonly object[] }"
+            }
+          ],
+          "defaults": {
+            "depth": "0"
+          }
+        },
+        {
+          "name": "ObjectInspectorList",
+          "description": "",
+          "parameters": [
+            {
+              "type": "{\n  data: object;\n  options: NormalizedInspectorOptions;\n  depth: number;\n  ancestors: readonly object[];\n}"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "InspectorEntryRow",
+          "description": "",
+          "parameters": [
+            {
+              "type": "{\n  entry: InspectorEntry;\n  options: NormalizedInspectorOptions;\n  depth: number;\n  ancestors: readonly object[];\n}"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Popover",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PopoverPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "PopoverTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PopoverPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "PopoverContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PopoverPrimitive.Popup.Props &\n  Pick<\n    PopoverPrimitive.Positioner.Props,\n    | \"align\"\n    | \"alignOffset\"\n    | \"side\"\n    | \"sideOffset\"\n    | \"anchor\"\n    | \"collisionAvoidance\"\n  > & {\n    positionerClassName?: string;\n  }"
+            }
+          ],
+          "defaults": {
+            "align": "\"center\"",
+            "alignOffset": "0",
+            "side": "\"bottom\"",
+            "sideOffset": "4"
+          }
+        },
+        {
+          "name": "PopoverHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "PopoverTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PopoverPrimitive.Title.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "PopoverDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "PopoverPrimitive.Description.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Progress",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ProgressPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ProgressTrack",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ProgressPrimitive.Track.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ProgressIndicator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ProgressPrimitive.Indicator.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ProgressLabel",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ProgressPrimitive.Label.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "ProgressValue",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ProgressPrimitive.Value.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "contracts": [],
+      "components": [
+        {
+          "name": "RadioGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "RadioGroupPrimitive.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "RadioGroupItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "RadioPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "schema-form",
+      "contracts": [
+        {
+          "name": "SchemaField",
+          "description": "",
+          "properties": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": true,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "description",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "type",
+              "type": "| \"string\"\n    | \"number\"\n    | \"boolean\"\n    | \"choice\"\n    | \"environment\"\n    | \"switch\"\n    | \"checkbox\"\n    | \"range\"\n    | \"textarea\"\n    | \"email\"\n    | \"password\"\n    | \"search\"\n    | \"url\"\n    | \"tel\"",
+              "required": true,
+              "description": "",
+              "options": [
+                "string",
+                "number",
+                "boolean",
+                "choice",
+                "environment",
+                "switch",
+                "checkbox",
+                "range",
+                "textarea",
+                "email",
+                "password",
+                "search",
+                "url",
+                "tel"
+              ]
+            },
+            {
+              "name": "placeholder",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "min",
+              "type": "number",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "max",
+              "type": "number",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "step",
+              "type": "number",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "required",
+              "type": "boolean",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "defaultValue",
+              "type": "string",
+              "required": false,
+              "description": "",
+              "options": []
+            },
+            {
+              "name": "options",
+              "type": "readonly (string | { label: string; value: string })[]",
+              "required": false,
+              "description": "",
+              "options": []
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "name": "SchemaForm",
+          "description": "",
+          "parameters": [
+            {
+              "type": "{\n  fields: readonly SchemaField[];\n  values: Readonly<Record<string, string>>;\n  onChange: (id: string, value: string) => void;\n  disabled?: boolean;\n  errors?: Readonly<Record<string, string>>;\n}"
+            }
+          ],
+          "defaults": {
+            "disabled": "false",
+            "errors": "{}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "contracts": [],
+      "components": [
+        {
+          "name": "SelectGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.Group.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SelectValue",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.Value.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SelectTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.Trigger.Props & {\n  size?: \"sm\" | \"default\";\n}"
+            }
+          ],
+          "defaults": {
+            "size": "\"default\""
+          }
+        },
+        {
+          "name": "SelectContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.Popup.Props &\n  Pick<\n    SelectPrimitive.Positioner.Props,\n    \"align\" | \"alignOffset\" | \"side\" | \"sideOffset\" | \"alignItemWithTrigger\"\n  >"
+            }
+          ],
+          "defaults": {
+            "side": "\"bottom\"",
+            "sideOffset": "4",
+            "align": "\"center\"",
+            "alignOffset": "0",
+            "alignItemWithTrigger": "true"
+          }
+        },
+        {
+          "name": "SelectLabel",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.GroupLabel.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SelectItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.Item.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SelectSeparator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SelectPrimitive.Separator.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SelectScrollUpButton",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof SelectPrimitive.ScrollUpArrow>"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SelectScrollDownButton",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<typeof SelectPrimitive.ScrollDownArrow>"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Separator",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SeparatorPrimitive.Props"
+            }
+          ],
+          "defaults": {
+            "orientation": "\"horizontal\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Sheet",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetClose",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Close.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetPortal",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Portal.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetOverlay",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Backdrop.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Popup.Props & {\n  side?: \"top\" | \"right\" | \"bottom\" | \"left\";\n  showCloseButton?: boolean;\n}"
+            }
+          ],
+          "defaults": {
+            "side": "\"right\"",
+            "showCloseButton": "true"
+          }
+        },
+        {
+          "name": "SheetHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetFooter",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetTitle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Title.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "SheetDescription",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SheetPrimitive.Description.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Skeleton",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"div\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Slider",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SliderPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {
+            "min": "0",
+            "max": "100"
+          }
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Spinner",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"svg\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Switch",
+          "description": "",
+          "parameters": [
+            {
+              "type": "SwitchPrimitive.Root.Props & {\n  size?: \"sm\" | \"default\";\n}"
+            }
+          ],
+          "defaults": {
+            "size": "\"default\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Table",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"table\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableHeader",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"thead\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableBody",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"tbody\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableFooter",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"tfoot\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableRow",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"tr\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableHead",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"th\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableCell",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"td\">"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TableCaption",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"caption\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Tabs",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TabsPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {
+            "orientation": "\"horizontal\""
+          }
+        },
+        {
+          "name": "TabsList",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TabsPrimitive.List.Props & VariantProps<typeof tabsListVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\""
+          }
+        },
+        {
+          "name": "TabsTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TabsPrimitive.Tab.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TabsContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TabsPrimitive.Panel.Props"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Textarea",
+          "description": "",
+          "parameters": [
+            {
+              "type": "React.ComponentProps<\"textarea\">"
+            }
+          ],
+          "defaults": {}
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "contracts": [],
+      "components": [
+        {
+          "name": "Toggle",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TogglePrimitive.Props & VariantProps<typeof toggleVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\"",
+            "size": "\"default\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "contracts": [],
+      "components": [
+        {
+          "name": "ToggleGroup",
+          "description": "",
+          "parameters": [
+            {
+              "type": "ToggleGroupPrimitive.Props &\n  VariantProps<typeof toggleVariants> & {\n    spacing?: number;\n    orientation?: \"horizontal\" | \"vertical\";\n  }"
+            }
+          ],
+          "defaults": {
+            "spacing": "2",
+            "orientation": "\"horizontal\""
+          }
+        },
+        {
+          "name": "ToggleGroupItem",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TogglePrimitive.Props & VariantProps<typeof toggleVariants>"
+            }
+          ],
+          "defaults": {
+            "variant": "\"default\"",
+            "size": "\"default\""
+          }
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "contracts": [],
+      "components": [
+        {
+          "name": "TooltipProvider",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TooltipPrimitive.Provider.Props"
+            }
+          ],
+          "defaults": {
+            "delay": "0"
+          }
+        },
+        {
+          "name": "Tooltip",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TooltipPrimitive.Root.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TooltipTrigger",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TooltipPrimitive.Trigger.Props"
+            }
+          ],
+          "defaults": {}
+        },
+        {
+          "name": "TooltipContent",
+          "description": "",
+          "parameters": [
+            {
+              "type": "TooltipPrimitive.Popup.Props &\n  Pick<\n    TooltipPrimitive.Positioner.Props,\n    \"align\" | \"alignOffset\" | \"side\" | \"sideOffset\"\n  >"
+            }
+          ],
+          "defaults": {
+            "side": "\"top\"",
+            "sideOffset": "4",
+            "align": "\"center\"",
+            "alignOffset": "0"
+          }
+        }
+      ]
+    }
+  ]
+}

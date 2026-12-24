@@ -16,7 +16,10 @@
     "./components/*": "./src/components/*.tsx",
     "./provider": "./src/providers/uai-provider.tsx",
     "./utils": "./src/lib/utils.ts",
-    "./styles.css": "./src/styles.css"
+    "./styles.css": "./src/styles.css",
+    "./catalog": "./catalog.json",
+    "./contracts": "./contracts.json",
+    "./stories/*": "./src/components/*.stories.generated.tsx"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
