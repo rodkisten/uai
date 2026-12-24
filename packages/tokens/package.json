@@ -16,7 +16,10 @@
     "./tweakcn": "./src/tweakcn.ts",
     "./publication": "./src/publication.ts",
     "./publisher": "./src/publisher.ts",
-    "./loader": "./src/loader.ts"
+    "./loader": "./src/loader.ts",
+    "./r2-storage": "./src/r2-storage.ts",
+    "./distribution": "./src/distribution.ts",
+    "./diff": "./src/diff.ts"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
