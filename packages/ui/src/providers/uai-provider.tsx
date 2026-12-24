@@ -40,5 +40,5 @@ export function useUai() {
 }
 
 export function useUaiPortalContainer() {
-  return useUai().portalContainer;
+  return useUai().portalContainer ?? undefined;
 }

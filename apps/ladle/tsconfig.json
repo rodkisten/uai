@@ -1,0 +1,9 @@
+{
+  "extends": "../../packages/ui/tsconfig.json",
+  "include": [
+    "src/**/*.tsx",
+    ".ladle/**/*.tsx",
+    "vite.config.ts",
+    "src/**/*.d.ts"
+  ]
+}

@@ -3,7 +3,17 @@ import tseslint from "typescript-eslint";
 import globals from "globals";
 import prettier from "eslint-config-prettier";
 export default [
-  { ignores: ["dist/**", "public/r/**", "node_modules/**", "coverage/**"] },
+  {
+    ignores: [
+      "**/dist/**",
+      "**/.turbo/**",
+      "**/coverage/**",
+      "dist/**",
+      "public/r/**",
+      "node_modules/**",
+      "coverage/**",
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

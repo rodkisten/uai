@@ -4,3 +4,4 @@ public/r/
 dist/
 
 .turbo/
+apps/ladle/dist/

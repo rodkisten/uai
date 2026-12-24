@@ -31,7 +31,10 @@
     "ui:stage": "node tooling/component-audit/stage.mjs",
     "ui:catalog": "node tooling/component-audit/catalog.mjs",
     "ui:import": "node tooling/component-import/import.mjs",
-    "ui:typecheck": "pnpm --filter @rodkisten/uai-ui typecheck"
+    "ui:typecheck": "pnpm --filter @rodkisten/uai-ui typecheck",
+    "ladle:dev": "pnpm --filter @rodkisten/uai-ladle dev",
+    "ladle:build": "pnpm --filter @rodkisten/uai-ladle build",
+    "ladle:typecheck": "pnpm --filter @rodkisten/uai-ladle typecheck"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",

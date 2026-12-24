@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@rodkisten/uai-ui/styles.css";
+
+@source "../../../packages/ui/src";
+
+@custom-variant dark (
+  &:where(.dark, .dark *, [data-uai-theme="dark"], [data-uai-theme="dark"] *)
+);
