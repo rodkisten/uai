@@ -2,6 +2,7 @@ name: UAI Quality
 on:
   workflow_call:
 permissions:
+  packages: read
   contents: read
 jobs:
   validate:
@@ -12,9 +13,20 @@ jobs:
         with:
           node-version: 24
       - uses: pnpm/action-setup@v4
+      - name: Configure GitHub Packages
+        shell: bash
+        run: |
+          umask 077
+          config="$RUNNER_TEMP/uai-npmrc"
+          printf '%s\\n' '@rodkisten:registry=https://npm.pkg.github.com/' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$config"
+          echo "NPM_CONFIG_USERCONFIG=$config" >> "$GITHUB_ENV"
       - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
       - run: pnpm lint
       - run: pnpm typecheck
+      - run: pnpm ui:test
+      - run: pnpm --filter @rodkisten/uai-component-scanner typecheck
       - run: pnpm build
       - uses: actions/upload-artifact@v4
         with:

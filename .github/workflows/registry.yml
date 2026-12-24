@@ -8,6 +8,7 @@ concurrency:
   group: uai-registry-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 permissions:
+  packages: read
   contents: read
 jobs:
   build:

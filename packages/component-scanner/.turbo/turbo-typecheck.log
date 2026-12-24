@@ -1,0 +1,2 @@
+[WARN] Failed to replace env in config: ${NODE_AUTH_TOKEN} in .npmrc key "_authToken"
+$ tsc --noEmit -p tsconfig.json

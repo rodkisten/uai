@@ -1,0 +1,28 @@
+{
+  "name": "@rodkisten/uai-component-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rodkisten/uai.git",
+    "directory": "packages/component-scanner"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
+  "scripts": {
+    "test": "node --test *.test.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "typescript-ast": "npm:typescript@6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "7.1.2"
+  }
+}

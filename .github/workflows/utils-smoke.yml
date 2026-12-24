@@ -7,6 +7,7 @@ on:
       - ".github/workflows/utils-smoke.yml"
   workflow_dispatch:
 permissions:
+  packages: read
   contents: read
 jobs:
   smoke:
@@ -17,7 +18,16 @@ jobs:
         with:
           node-version: 24
       - uses: pnpm/action-setup@v4
+      - name: Configure GitHub Packages
+        shell: bash
+        run: |
+          umask 077
+          config="$RUNNER_TEMP/uai-npmrc"
+          printf '%s\\n' '@rodkisten:registry=https://npm.pkg.github.com/' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$config"
+          echo "NPM_CONFIG_USERCONFIG=$config" >> "$GITHUB_ENV"
       - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
       - run: pnpm test:utils
       - run: pnpm test:types
       - name: Verify packed package exports

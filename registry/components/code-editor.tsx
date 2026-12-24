@@ -4,7 +4,7 @@ import {
   closeBracketsKeymap,
   completionKeymap,
   startCompletion,
-} from "@codemirror/autocomplete";
+} from '@codemirror/autocomplete';
 import {
   defaultKeymap,
   history,
@@ -15,9 +15,9 @@ import {
   redo,
   toggleComment,
   undo,
-} from "@codemirror/commands";
-import { javascript } from "@codemirror/lang-javascript";
-import { yaml } from "@codemirror/lang-yaml";
+} from '@codemirror/commands';
+import { javascript } from '@codemirror/lang-javascript';
+import { yaml } from '@codemirror/lang-yaml';
 import {
   bracketMatching,
   defaultHighlightStyle,
@@ -28,22 +28,22 @@ import {
   indentUnit,
   syntaxHighlighting,
   unfoldAll,
-} from "@codemirror/language";
-import { linter, lintGutter, lintKeymap, type Diagnostic } from "@codemirror/lint";
+} from '@codemirror/language';
+import { linter, lintGutter, lintKeymap, type Diagnostic } from '@codemirror/lint';
 import {
   highlightSelectionMatches,
   openSearchPanel,
   search,
   searchKeymap,
-} from "@codemirror/search";
+} from '@codemirror/search';
 import {
   Annotation,
   Compartment,
   EditorState,
   Transaction,
   type Extension,
-} from "@codemirror/state";
-import { oneDark } from "@codemirror/theme-one-dark";
+} from '@codemirror/state';
+import { oneDark } from '@codemirror/theme-one-dark';
 import {
   crosshairCursor,
   drawSelection,
@@ -56,10 +56,10 @@ import {
   lineNumbers,
   placeholder as hint,
   rectangularSelection,
-} from "@codemirror/view";
-import { basicSetup } from "codemirror";
-import { useEffect, useRef, useState } from "react";
-import { Button } from "@/components/ui/button";
+} from '@codemirror/view';
+import { basicSetup } from 'codemirror';
+import { useEffect, useRef, useState } from 'react';
+import { Button } from '@/components/ui/button';
 
 // TODO(extract): Move mobile Safari CodeMirror theme & touch toolbar primitives into a shared
 // `shared/codemirror/` helper so script editors, network payload editors, and inspectors
@@ -69,13 +69,13 @@ const EMPTY_EXTENSIONS: readonly Extension[] = [];
 const external = Annotation.define<boolean>();
 
 export type CodeEditorLanguage =
-  | "yaml"
-  | "javascript"
-  | "typescript"
-  | "jsx"
-  | "tsx"
-  | "json"
-  | "text";
+  | 'yaml'
+  | 'javascript'
+  | 'typescript'
+  | 'jsx'
+  | 'tsx'
+  | 'json'
+  | 'text';
 
 export interface CodeEditorProps {
   value: string;
@@ -89,7 +89,7 @@ export interface CodeEditorProps {
   completionDescription?: string;
   language?: CodeEditorLanguage;
   extensions?: readonly Extension[];
-  theme?: "dark" | "light";
+  theme?: 'dark' | 'light';
   onViewReady?: (view: EditorView | null) => void;
   // ✨ Optional enhanced capabilities (defaults preserve 100% of existing behavior):
   toolbar?: boolean;
@@ -108,33 +108,41 @@ function builtInJsonLinter(view: EditorView): readonly Diagnostic[] {
     JSON.parse(doc);
     return [];
   } catch (err) {
-    const message = err instanceof Error ? err.message : "Invalid JSON";
+    const message = err instanceof Error ? err.message : 'Invalid JSON';
     const posMatch = message.match(/position\s+(\d+)/i);
     const pos = posMatch ? Math.min(Number(posMatch[1]), doc.length) : 0;
     return [
       {
         from: pos,
         to: Math.min(pos + 1, doc.length),
-        severity: "error",
+        severity: 'error',
         message,
       },
     ];
   }
 }
 
+function resolveLanguageMode(
+  language: CodeEditorProps['language'],
+  script: boolean,
+  expression: boolean,
+) {
+  return language ?? (script || expression ? 'text' : 'yaml');
+}
+
 export function CodeEditor({
   value,
   onChange,
   disabled = false,
-  placeholder = "",
+  placeholder = '',
   script = false,
   expression = false,
   suggestions = [],
-  ariaLabel = "Code editor",
-  completionDescription = "Context reference",
+  ariaLabel = 'Code editor',
+  completionDescription = 'Context reference',
   language,
   extensions = EMPTY_EXTENSIONS,
-  theme = "dark",
+  theme = 'dark',
   onViewReady,
   // ✨ New optional props with safe backward-compatible defaults
   toolbar = false,
@@ -167,22 +175,22 @@ export function CodeEditor({
   const indentConfig = useRef(new Compartment());
   const lintConfig = useRef(new Compartment());
 
-  const resolvedLanguage = language ?? (script || expression ? "text" : "yaml");
+  const resolvedLanguage = resolveLanguageMode(language, script, expression);
 
   // ✨ Expanded language support: yaml, javascript, typescript, jsx, tsx, json, text
   const resolveLanguage = (): Extension => {
     switch (resolvedLanguage) {
-      case "yaml":
+      case 'yaml':
         return yaml();
-      case "javascript":
+      case 'javascript':
         return javascript();
-      case "typescript":
+      case 'typescript':
         return javascript({ typescript: true });
-      case "jsx":
+      case 'jsx':
         return javascript({ jsx: true });
-      case "tsx":
+      case 'tsx':
         return javascript({ typescript: true, jsx: true });
-      case "json":
+      case 'json':
         return javascript();
       default:
         return [];
@@ -194,42 +202,42 @@ export function CodeEditor({
     if (lintSource) {
       return [lintGutter(), linter(lintSource)];
     }
-    if (resolvedLanguage === "json") {
+    if (resolvedLanguage === 'json') {
       return [lintGutter(), linter(builtInJsonLinter)];
     }
     return [];
   };
 
   const resolveTheme = (): Extension => [
-    theme === "dark" ? oneDark : syntaxHighlighting(defaultHighlightStyle, { fallback: true }),
+    theme === 'dark' ? oneDark : syntaxHighlighting(defaultHighlightStyle, { fallback: true }),
     EditorView.theme(
       {
-        "&": { backgroundColor: "var(--background)", color: "var(--foreground)" },
-        ".cm-gutters": {
-          backgroundColor: "var(--muted)",
-          color: "var(--muted-foreground)",
-          borderRight: "1px solid var(--border)",
+        '&': { backgroundColor: 'var(--background)', color: 'var(--foreground)' },
+        '.cm-gutters': {
+          backgroundColor: 'var(--muted)',
+          color: 'var(--muted-foreground)',
+          borderRight: '1px solid var(--border)',
         },
-        ".cm-activeLine,.cm-activeLineGutter": { backgroundColor: "var(--accent)" },
+        '.cm-activeLine,.cm-activeLineGutter': { backgroundColor: 'var(--accent)' },
         // ✨ Search panel & tooltip styling inside Shadow DOM + iPhone Safari touch targets
-        ".cm-panels": {
-          backgroundColor: "var(--muted)",
-          color: "var(--foreground)",
-          borderBottom: "1px solid var(--border)",
+        '.cm-panels': {
+          backgroundColor: 'var(--muted)',
+          color: 'var(--foreground)',
+          borderBottom: '1px solid var(--border)',
         },
-        ".cm-search input, .cm-search button": {
-          fontSize: "16px",
-          minHeight: "32px",
-          borderRadius: "6px",
+        '.cm-search input, .cm-search button': {
+          fontSize: '16px',
+          minHeight: '32px',
+          borderRadius: '6px',
         },
-        ".cm-tooltip": {
-          backgroundColor: "var(--popover, var(--background))",
-          color: "var(--popover-foreground, var(--foreground))",
-          border: "1px solid var(--border)",
-          borderRadius: "6px",
+        '.cm-tooltip': {
+          backgroundColor: 'var(--popover, var(--background))',
+          color: 'var(--popover-foreground, var(--foreground))',
+          border: '1px solid var(--border)',
+          borderRadius: '6px',
         },
       },
-      { dark: theme === "dark" },
+      { dark: theme === 'dark' },
     ),
   ];
 
@@ -284,7 +292,7 @@ export function CodeEditor({
           wrapConfig.current.of(wrapEnabled ? EditorView.lineWrapping : []),
           indentConfig.current.of([
             EditorState.tabSize.of(tabSize),
-            indentUnit.of(" ".repeat(Math.max(1, tabSize))),
+            indentUnit.of(' '.repeat(Math.max(1, tabSize))),
           ]),
 
           // ✨ Autocompletion (expression context references or general identifier completion)
@@ -304,8 +312,8 @@ export function CodeEditor({
                         from: token?.from ?? context.pos,
                         options: [...new Set(options.current)].map((label) => ({
                           label,
-                          type: "variable",
-                          detail: label.split(".")[0],
+                          type: 'variable',
+                          detail: label.split('.')[0],
                           info: completionDescription,
                         })),
                       };
@@ -317,26 +325,23 @@ export function CodeEditor({
             : [autocompletion({ activateOnTyping: true })]),
 
           themeConfig.current.of(resolveTheme()),
-          access.current.of([
-            EditorState.readOnly.of(disabled),
-            EditorView.editable.of(!disabled),
-          ]),
+          access.current.of([EditorState.readOnly.of(disabled), EditorView.editable.of(!disabled)]),
           hints.current.of(hint(placeholder)),
           EditorView.contentAttributes.of({
-            "aria-label": ariaLabel,
-            autocapitalize: "off",
-            spellcheck: "false",
-            autocorrect: "off",
+            'aria-label': ariaLabel,
+            autocapitalize: 'off',
+            spellcheck: 'false',
+            autocorrect: 'off',
           }),
           EditorView.theme({
-            "&": { fontSize: "16px", borderRadius: "8px", overflow: "hidden" },
-            ".cm-scroller": {
-              minHeight: script ? "160px" : "48px",
-              maxHeight: script ? "45vh" : "220px",
-              overflow: "auto",
-              overscrollBehavior: "contain",
+            '&': { fontSize: '16px', borderRadius: '8px', overflow: 'hidden' },
+            '.cm-scroller': {
+              minHeight: script ? '160px' : '48px',
+              maxHeight: script ? '45vh' : '220px',
+              overflow: 'auto',
+              overscrollBehavior: 'contain',
             },
-            ".cm-content": { padding: "6px 0" },
+            '.cm-content': { padding: '6px 0' },
           }),
           EditorView.updateListener.of((u) => {
             if (u.docChanged && !u.transactions.some((t) => t.annotation(external))) {
@@ -412,7 +417,7 @@ export function CodeEditor({
     view.current?.dispatch({
       effects: indentConfig.current.reconfigure([
         EditorState.tabSize.of(tabSize),
-        indentUnit.of(" ".repeat(Math.max(1, tabSize))),
+        indentUnit.of(' '.repeat(Math.max(1, tabSize))),
       ]),
     });
   }, [tabSize]);
@@ -520,7 +525,7 @@ export function CodeEditor({
             onClick={() => setWrapEnabled((prev) => !prev)}
             title="Toggle Line Wrap"
           >
-            {wrapEnabled ? "No Wrap" : "Wrap"}
+            {wrapEnabled ? 'No Wrap' : 'Wrap'}
           </Button>
           <Button
             variant="ghost"
@@ -563,7 +568,7 @@ export function CodeEditor({
               return;
             }
             const pos = editor.state.selection.main.head;
-            const prefix = editor.state.sliceDoc(0, pos).match(/[\w.]+$/)?.[0] ?? "";
+            const prefix = editor.state.sliceDoc(0, pos).match(/[\w.]+$/)?.[0] ?? '';
             const insert = e.target.value;
             editor.dispatch({
               changes: { from: pos - prefix.length, to: pos, insert },

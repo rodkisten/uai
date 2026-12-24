@@ -1,7 +1,15 @@
 packages:
+  - tooling/eslint-compat
+  - packages/component-scanner
   - packages/ci-utils
   - packages/logger
   - packages/summary
 minimumReleaseAgeExclude:
   - '@rodkisten/code-standards'
   - knip@6.52.0
+  - '@codemirror/view@6.44.5'
+
+# UAI CodeMirror singleton versions
+overrides:
+  '@codemirror/view': 6.44.5
+  '@codemirror/state': 6.7.6
