@@ -8,6 +8,7 @@ packages:
   - packages/ci-utils
   - packages/logger
   - packages/summary
+  - apps/theme-distribution
 minimumReleaseAgeExclude:
   - '@rodkisten/code-standards'
   - knip@6.52.0

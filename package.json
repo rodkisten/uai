@@ -47,7 +47,8 @@
     "upstream:review": "node tooling/upstream-sync/review-cli.mjs",
     "theme:test": "vitest run --config packages/tokens/vitest.config.ts",
     "theme:discover": "node tooling/theme-studio/discover.mjs",
-    "theme:typecheck": "tsc --noEmit -p packages/tokens/tsconfig.json"
+    "theme:typecheck": "tsc --noEmit -p packages/tokens/tsconfig.json",
+    "theme:worker:typecheck": "pnpm --filter @rodkisten/uai-theme-distribution typecheck"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",
