@@ -17,14 +17,69 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+          registry-url: https://npm.pkg.github.com
+          scope: "@rodkisten"
       - uses: pnpm/action-setup@v4
-      - name: Configure GitHub Packages
+      - name: Verify GitHub Packages authentication
         shell: bash
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
         run: |
+          set -Eeuo pipefail
           umask 077
+
           config="$RUNNER_TEMP/uai-npmrc"
-          printf '%s\\n' '@rodkisten:registry=https://npm.pkg.github.com/' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$config"
+
+          printf '%s\n' \
+            '@rodkisten:registry=https://npm.pkg.github.com/' \
+            "//npm.pkg.github.com/:_authToken=$NODE_AUTH_TOKEN" \
+            > "$config"
+
+          export NPM_CONFIG_USERCONFIG="$config"
           echo "NPM_CONFIG_USERCONFIG=$config" >> "$GITHUB_ENV"
+
+          endpoint="https://npm.pkg.github.com/@rodkisten%2Fcode-standards"
+
+          http_status=$(curl -sS \
+            -o /dev/null \
+            -w '%{http_code}' \
+            -H "Authorization: Bearer $NODE_AUTH_TOKEN" \
+            -H "Accept: application/json" \
+            "$endpoint")
+
+          echo "REGISTRY HTTP: $http_status"
+
+          npm_status=0
+          pnpm_status=0
+
+          npm view @rodkisten/code-standards version \
+            --registry=https://npm.pkg.github.com/ \
+            > "$RUNNER_TEMP/uai-npm-probe.log" 2>&1 \
+            || npm_status=$?
+
+          pnpm view @rodkisten/code-standards version \
+            > "$RUNNER_TEMP/uai-pnpm-probe.log" 2>&1 \
+            || pnpm_status=$?
+
+          echo "NPM AUTH EXIT: $npm_status"
+          echo "PNPM AUTH EXIT: $pnpm_status"
+
+          if [ "$http_status" != 200 ]; then
+            echo "::error::GitHub registry rejected the workflow token"
+            exit 1
+          fi
+
+          if [ "$npm_status" -ne 0 ]; then
+            echo "::error::npm authentication failed"
+            exit 1
+          fi
+
+          if [ "$pnpm_status" -ne 0 ]; then
+            echo "::error::pnpm authentication failed"
+            exit 1
+          fi
+
+          echo "PACKAGE AUTHENTICATION: PASS"
       - run: pnpm install --frozen-lockfile
         env:
           NODE_AUTH_TOKEN: ${{ github.token }}
