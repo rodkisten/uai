@@ -1,0 +1,1776 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "filename": "badge.tsx",
+      "sourceHash": "376b54f18ecd1fdf900c41882bb2143037b2c0b39d89feafddb9c37089f7f0e5",
+      "astHash": "c5fc6c60e05957c1c8213dbf87eea39e0eecb2e3f2aec73e24c8c077a8cf8b65",
+      "imports": [
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render",
+        "class-variance-authority",
+        "cn"
+      ],
+      "exports": [
+        "Badge",
+        "badgeVariants"
+      ],
+      "components": [
+        "Badge"
+      ],
+      "props": [
+        "className",
+        "props",
+        "render",
+        "variant"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render"
+      ],
+      "variants": {
+        "variant": [
+          "default",
+          "secondary",
+          "destructive",
+          "outline",
+          "ghost",
+          "link"
+        ]
+      },
+      "portalCalls": [],
+      "name": "badge",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/badge.tsx"
+      },
+      "storyStatus": "generated"
+    },
+    {
+      "filename": "breadcrumb.tsx",
+      "sourceHash": "f56022228dd50eeb26677cd64edd8dbc71331edda75bfe05689c34f5619d8932",
+      "astHash": "780a5f9cc1690f7ae509f98e3a7ab6b740ce86d95e4ea8085b8460ce5e1a2610",
+      "imports": [
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render",
+        "cn",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "Breadcrumb",
+        "BreadcrumbEllipsis",
+        "BreadcrumbItem",
+        "BreadcrumbLink",
+        "BreadcrumbList",
+        "BreadcrumbPage",
+        "BreadcrumbSeparator"
+      ],
+      "components": [
+        "Breadcrumb",
+        "BreadcrumbEllipsis",
+        "BreadcrumbItem",
+        "BreadcrumbLink",
+        "BreadcrumbList",
+        "BreadcrumbPage",
+        "BreadcrumbSeparator"
+      ],
+      "props": [
+        "children",
+        "className",
+        "props",
+        "render"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "breadcrumb",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/breadcrumb.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "button.tsx",
+      "sourceHash": "2f186b2b53b97950c32bea7f18d91f0d842f1e986b25f0803283d932edb249c0",
+      "astHash": "f3b1459c856e212df93186ea8a4b531f5e15cfdfb8b70f2762acb500d9933832",
+      "imports": [
+        "@base-ui/react/button",
+        "class-variance-authority",
+        "cn"
+      ],
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "components": [
+        "Button"
+      ],
+      "props": [
+        "className",
+        "props",
+        "size",
+        "variant"
+      ],
+      "tokens": [
+        "--foreground",
+        "--radius-md",
+        "--secondary"
+      ],
+      "primitives": [
+        "@base-ui/react/button"
+      ],
+      "variants": {
+        "size": [
+          "default",
+          "xs",
+          "sm",
+          "lg",
+          "icon",
+          "icon-xs",
+          "icon-sm",
+          "icon-lg"
+        ],
+        "variant": [
+          "default",
+          "outline",
+          "secondary",
+          "ghost",
+          "destructive",
+          "link"
+        ]
+      },
+      "portalCalls": [],
+      "name": "button",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/button.tsx"
+      },
+      "storyStatus": "generated"
+    },
+    {
+      "filename": "button-group.tsx",
+      "sourceHash": "e89a8b4fb0e24b0941cdb93af20bc03aa63a953d7bdb72c1743d263676d904ef",
+      "astHash": "59956845045c2848c4989a3eff3a0a4157c4ab40c33b7d26e6d99ca78d2514a8",
+      "imports": [
+        "./separator",
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render",
+        "class-variance-authority",
+        "cn"
+      ],
+      "exports": [
+        "ButtonGroup",
+        "ButtonGroupSeparator",
+        "ButtonGroupText",
+        "buttonGroupVariants"
+      ],
+      "components": [
+        "ButtonGroup",
+        "ButtonGroupSeparator",
+        "ButtonGroupText"
+      ],
+      "props": [
+        "className",
+        "orientation",
+        "props",
+        "render"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render"
+      ],
+      "variants": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      },
+      "portalCalls": [],
+      "name": "button-group",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/button-group.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "card.tsx",
+      "sourceHash": "c7d284ef8fb05655b10bd4e95553d74493b2fea005659f46d44ce87d42695c1e",
+      "astHash": "f8a22dc450abc3b9b6fdaedbf165e22de5f62fbe56bb5ef7039a89e3c1b448d1",
+      "imports": [
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Card",
+        "CardAction",
+        "CardContent",
+        "CardDescription",
+        "CardFooter",
+        "CardHeader",
+        "CardTitle"
+      ],
+      "components": [
+        "Card",
+        "CardAction",
+        "CardContent",
+        "CardDescription",
+        "CardFooter",
+        "CardHeader",
+        "CardTitle"
+      ],
+      "props": [
+        "className",
+        "props",
+        "size"
+      ],
+      "tokens": [
+        "--card-spacing",
+        "--spacing"
+      ],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "card",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/card.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "checkbox.tsx",
+      "sourceHash": "cdd558134d5ea84e3855743600499a3e9efcda93fcc1aa58d087720d87de1795",
+      "astHash": "5fd0a08c7f16bee278b5ec276a90dc0b9b0c54bc018dad5377e0d6aac4839152",
+      "imports": [
+        "@base-ui/react/checkbox",
+        "cn",
+        "lucide-react"
+      ],
+      "exports": [
+        "Checkbox"
+      ],
+      "components": [
+        "Checkbox"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/checkbox"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "checkbox",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/checkbox.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "code-editor.tsx",
+      "sourceHash": "0ce7438f73ad42f8ce7952919cc6db26608e9c4601126b7055dc54e59eb7a63e",
+      "astHash": "569310987e625b60b3a2ec1b54b7f0c6654b7da78aa7640facbdff6ac76e6953",
+      "imports": [
+        "./button",
+        "@codemirror/autocomplete",
+        "@codemirror/commands",
+        "@codemirror/lang-javascript",
+        "@codemirror/lang-yaml",
+        "@codemirror/language",
+        "@codemirror/lint",
+        "@codemirror/search",
+        "@codemirror/state",
+        "@codemirror/theme-one-dark",
+        "@codemirror/view",
+        "codemirror",
+        "react"
+      ],
+      "exports": [
+        "CodeEditor"
+      ],
+      "components": [
+        "CodeEditor"
+      ],
+      "props": [
+        "ariaLabel",
+        "completionDescription",
+        "disabled",
+        "expression",
+        "extensions",
+        "language",
+        "lineWrapping",
+        "lintSource",
+        "onChange",
+        "onViewReady",
+        "placeholder",
+        "script",
+        "suggestions",
+        "tabSize",
+        "theme",
+        "toolbar",
+        "value"
+      ],
+      "tokens": [
+        "--accent",
+        "--background",
+        "--border",
+        "--foreground",
+        "--muted",
+        "--muted-foreground",
+        "--popover",
+        "--popover-foreground"
+      ],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "code-editor",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "uai",
+        "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+        "path": "registry/components/code-editor.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "collapsible.tsx",
+      "sourceHash": "cf6333da05adc3d96abf7ce0928c0c9a3fe3c6df46f7771551220a9205c41975",
+      "astHash": "82a81cbf22706b093e39b231b620d5d222b83ffd7f4182421fd599a2c95b4d80",
+      "imports": [
+        "@base-ui/react/collapsible"
+      ],
+      "exports": [
+        "Collapsible",
+        "CollapsibleContent",
+        "CollapsibleTrigger"
+      ],
+      "components": [
+        "Collapsible",
+        "CollapsibleContent",
+        "CollapsibleTrigger"
+      ],
+      "props": [
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/collapsible"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "collapsible",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/collapsible.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "context-menu.tsx",
+      "sourceHash": "dba16c2c936544a21a35c9db9e92c5dd67facce6048479f509e6b235f41896fb",
+      "astHash": "837c393ee9bb6f387ca47f84004de90c21386ee9e6a73cf24b8a67643a94a6f3",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "@base-ui/react/context-menu",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "ContextMenu",
+        "ContextMenuCheckboxItem",
+        "ContextMenuContent",
+        "ContextMenuGroup",
+        "ContextMenuItem",
+        "ContextMenuLabel",
+        "ContextMenuPortal",
+        "ContextMenuRadioGroup",
+        "ContextMenuRadioItem",
+        "ContextMenuSeparator",
+        "ContextMenuShortcut",
+        "ContextMenuSub",
+        "ContextMenuSubContent",
+        "ContextMenuSubTrigger",
+        "ContextMenuTrigger"
+      ],
+      "components": [
+        "ContextMenu",
+        "ContextMenuCheckboxItem",
+        "ContextMenuContent",
+        "ContextMenuGroup",
+        "ContextMenuItem",
+        "ContextMenuLabel",
+        "ContextMenuPortal",
+        "ContextMenuRadioGroup",
+        "ContextMenuRadioItem",
+        "ContextMenuSeparator",
+        "ContextMenuShortcut",
+        "ContextMenuSub",
+        "ContextMenuSubContent",
+        "ContextMenuSubTrigger",
+        "ContextMenuTrigger"
+      ],
+      "props": [
+        "align",
+        "alignOffset",
+        "checked",
+        "children",
+        "className",
+        "inset",
+        "props",
+        "side",
+        "sideOffset",
+        "variant"
+      ],
+      "tokens": [
+        "--available-height",
+        "--transform-origin"
+      ],
+      "primitives": [
+        "@base-ui/react/context-menu"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "context-menu",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/context-menu.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "dialog.tsx",
+      "sourceHash": "a0e663059df02939e6e5866f997c0f102acdd3abdac808afade85a8866263ca2",
+      "astHash": "4aae2aa45fd02251b9aedb3424147404c4c0d3ddbf1425a9ac4878de43808dc4",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "./button",
+        "@base-ui/react/dialog",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "Dialog",
+        "DialogClose",
+        "DialogContent",
+        "DialogDescription",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogOverlay",
+        "DialogPortal",
+        "DialogTitle",
+        "DialogTrigger"
+      ],
+      "components": [
+        "Dialog",
+        "DialogClose",
+        "DialogContent",
+        "DialogDescription",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogOverlay",
+        "DialogPortal",
+        "DialogTitle",
+        "DialogTrigger"
+      ],
+      "props": [
+        "children",
+        "className",
+        "props",
+        "showCloseButton"
+      ],
+      "tokens": [
+        "--radius-4xl"
+      ],
+      "primitives": [
+        "@base-ui/react/dialog"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "dialog",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/dialog.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "dropdown-menu.tsx",
+      "sourceHash": "d8cf6809444879b8259239a791dbbd10c1d027132e15b1867da1ed9896256bed",
+      "astHash": "5f6d7800d08a47c7bfe2445db62751b931db03bc276f8492f0a061bf632cc75b",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "@base-ui/react/menu",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "DropdownMenu",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuContent",
+        "DropdownMenuGroup",
+        "DropdownMenuItem",
+        "DropdownMenuLabel",
+        "DropdownMenuPortal",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubContent",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuTrigger"
+      ],
+      "components": [
+        "DropdownMenu",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuContent",
+        "DropdownMenuGroup",
+        "DropdownMenuItem",
+        "DropdownMenuLabel",
+        "DropdownMenuPortal",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubContent",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuTrigger"
+      ],
+      "props": [
+        "align",
+        "alignOffset",
+        "checked",
+        "children",
+        "className",
+        "inset",
+        "props",
+        "side",
+        "sideOffset",
+        "surface",
+        "variant"
+      ],
+      "tokens": [
+        "--anchor-width",
+        "--available-height",
+        "--transform-origin"
+      ],
+      "primitives": [
+        "@base-ui/react/menu"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "dropdown-menu",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/dropdown-menu.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "empty.tsx",
+      "sourceHash": "81b7341ebd5bc7bfb01b1e7af6d7f6f0fa8ae755b8581c7996013e09c59cc55b",
+      "astHash": "90dc04ad9bcd6dd96a4fdab0c5afa0b10d69b17dd05229dd851f3c9184ae5915",
+      "imports": [
+        "class-variance-authority",
+        "cn"
+      ],
+      "exports": [
+        "Empty",
+        "EmptyContent",
+        "EmptyDescription",
+        "EmptyHeader",
+        "EmptyMedia",
+        "EmptyTitle"
+      ],
+      "components": [
+        "Empty",
+        "EmptyContent",
+        "EmptyDescription",
+        "EmptyHeader",
+        "EmptyMedia",
+        "EmptyTitle"
+      ],
+      "props": [
+        "className",
+        "props",
+        "variant"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {
+        "variant": [
+          "default",
+          "icon"
+        ]
+      },
+      "portalCalls": [],
+      "name": "empty",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/empty.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "field.tsx",
+      "sourceHash": "fa6bb100ca4de2e27b64a9fc0deb252dd62b41d0f607c1134e7be0b0ec8d1841",
+      "astHash": "c091e96a806b458b5cef5120b14c89b96a937757bdcc2392b3609d033ce90108",
+      "imports": [
+        "./label",
+        "./separator",
+        "class-variance-authority",
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Field",
+        "FieldContent",
+        "FieldDescription",
+        "FieldError",
+        "FieldGroup",
+        "FieldLabel",
+        "FieldLegend",
+        "FieldSeparator",
+        "FieldSet",
+        "FieldTitle"
+      ],
+      "components": [
+        "Field",
+        "FieldContent",
+        "FieldDescription",
+        "FieldError",
+        "FieldGroup",
+        "FieldLabel",
+        "FieldLegend",
+        "FieldSeparator",
+        "FieldSet",
+        "FieldTitle"
+      ],
+      "props": [
+        "children",
+        "className",
+        "errors",
+        "orientation",
+        "props",
+        "variant"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {
+        "orientation": [
+          "vertical",
+          "horizontal",
+          "responsive"
+        ]
+      },
+      "portalCalls": [],
+      "name": "field",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/field.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "file-tree.tsx",
+      "sourceHash": "d2fd5f85cb1e84b8868b247a7bc6bb14be51c34070b17e940b880156a0a8cf57",
+      "astHash": "1dedf529fa7eb4fe96455bb8aca0a9ff50e0c1748e878283b2e197a5731a283b",
+      "imports": [
+        "./file-tree-core",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "FileTree",
+        "FileTreeEntry",
+        "FileTreeNode",
+        "buildTree",
+        "filterTree"
+      ],
+      "components": [
+        "FileTree"
+      ],
+      "props": [
+        "depth",
+        "node",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "file-tree",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "uai",
+        "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+        "path": "registry/components/file-tree.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "hover-card.tsx",
+      "sourceHash": "a76edc9be5c424e2dba24c1aeb57bd33aef20b291b99743c397c5433125e7955",
+      "astHash": "b2fb100df255f3a0aeaa4c233b374bf2f59b66ae2b3a1665da9a72cc8a00e1be",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "@base-ui/react/preview-card"
+      ],
+      "exports": [
+        "HoverCard",
+        "HoverCardContent",
+        "HoverCardTrigger"
+      ],
+      "components": [
+        "HoverCard",
+        "HoverCardContent",
+        "HoverCardTrigger"
+      ],
+      "props": [
+        "align",
+        "alignOffset",
+        "className",
+        "props",
+        "side",
+        "sideOffset"
+      ],
+      "tokens": [
+        "--transform-origin"
+      ],
+      "primitives": [
+        "@base-ui/react/preview-card"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "hover-card",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/hover-card.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "input.tsx",
+      "sourceHash": "0dd0fa6b61740be76aa26cbeac5f5372196e569ea3d65421e56e6f8fc0234263",
+      "astHash": "e8a86184729228fe130ec30b778d4657e0ea92a86531e26ad99702e46be09a6a",
+      "imports": [
+        "@base-ui/react/input",
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Input"
+      ],
+      "components": [
+        "Input"
+      ],
+      "props": [
+        "className",
+        "props",
+        "type"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/input"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "input",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/input.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "input-group.tsx",
+      "sourceHash": "6216af4333f2fa724abc371b7c7daec573ead868cfcdb45569a6700da0fa5006",
+      "astHash": "23b014c35087144886619ba361841dd1792e5b462caa71b35208a4d1bdab08d4",
+      "imports": [
+        "./button",
+        "./input",
+        "./textarea",
+        "class-variance-authority",
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "InputGroup",
+        "InputGroupAddon",
+        "InputGroupButton",
+        "InputGroupInput",
+        "InputGroupText",
+        "InputGroupTextarea"
+      ],
+      "components": [
+        "InputGroup",
+        "InputGroupAddon",
+        "InputGroupButton",
+        "InputGroupInput",
+        "InputGroupText",
+        "InputGroupTextarea"
+      ],
+      "props": [
+        "align",
+        "className",
+        "props",
+        "size",
+        "type",
+        "variant"
+      ],
+      "tokens": [
+        "--radius"
+      ],
+      "primitives": [],
+      "variants": {
+        "align": [
+          "inline-start",
+          "inline-end",
+          "block-start",
+          "block-end"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "icon-xs",
+          "icon-sm"
+        ]
+      },
+      "portalCalls": [],
+      "name": "input-group",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/input-group.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "item.tsx",
+      "sourceHash": "3be4773effa64e33986419d477e8318d77de14b976b0b803d01f7867e0abc7df",
+      "astHash": "4ed6cf2521e14cf827033fdafe070b28a7d285a485f6d653b534e286b26797ce",
+      "imports": [
+        "./separator",
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render",
+        "class-variance-authority",
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Item",
+        "ItemActions",
+        "ItemContent",
+        "ItemDescription",
+        "ItemFooter",
+        "ItemGroup",
+        "ItemHeader",
+        "ItemMedia",
+        "ItemSeparator",
+        "ItemTitle"
+      ],
+      "components": [
+        "Item",
+        "ItemActions",
+        "ItemContent",
+        "ItemDescription",
+        "ItemFooter",
+        "ItemGroup",
+        "ItemHeader",
+        "ItemMedia",
+        "ItemSeparator",
+        "ItemTitle"
+      ],
+      "props": [
+        "className",
+        "props",
+        "render",
+        "size",
+        "variant"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/merge-props",
+        "@base-ui/react/use-render"
+      ],
+      "variants": {
+        "size": [
+          "default",
+          "sm",
+          "xs"
+        ],
+        "variant": [
+          "default",
+          "icon",
+          "image"
+        ]
+      },
+      "portalCalls": [],
+      "name": "item",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/item.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "label.tsx",
+      "sourceHash": "c5e849e39c81d6c1e123f88a24a0a9daddf184b6a076b6ef1e9c3a34c778ef91",
+      "astHash": "22929d4b1fd1a4619b2a3affb7eb92d84017fd6464d49f34946064012ff597b5",
+      "imports": [
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Label"
+      ],
+      "components": [
+        "Label"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "label",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/label.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "object-inspector.tsx",
+      "sourceHash": "77f32ec74b9f35497246647a381ccca881912683ef511eba6f260115b58124be",
+      "astHash": "43e96c53a2ffb3c64bc5729b3f962374fc6a6d0823a2915fd123f7b7700004cf",
+      "imports": [
+        "./object-inspector-core",
+        "./object-inspector-types",
+        "react"
+      ],
+      "exports": [
+        "ObjectInspector"
+      ],
+      "components": [
+        "ObjectInspector"
+      ],
+      "props": [
+        "ancestors",
+        "data",
+        "depth",
+        "entry",
+        "name",
+        "options"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "object-inspector",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "uai",
+        "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+        "path": "registry/components/object-inspector.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "popover.tsx",
+      "sourceHash": "72adc5135581742dd443dcc93fc426c4353c4d383252a13fd5f16054b6f30fe4",
+      "astHash": "60217318ed1bf49cad22c1c7d65101e3527fa2ab6f6466ae12e3e5fac3434223",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "@base-ui/react/popover",
+        "react"
+      ],
+      "exports": [
+        "Popover",
+        "PopoverContent",
+        "PopoverDescription",
+        "PopoverHeader",
+        "PopoverTitle",
+        "PopoverTrigger"
+      ],
+      "components": [
+        "Popover",
+        "PopoverContent",
+        "PopoverDescription",
+        "PopoverHeader",
+        "PopoverTitle",
+        "PopoverTrigger"
+      ],
+      "props": [
+        "align",
+        "alignOffset",
+        "anchor",
+        "className",
+        "collisionAvoidance",
+        "positionerClassName",
+        "props",
+        "side",
+        "sideOffset"
+      ],
+      "tokens": [
+        "--transform-origin"
+      ],
+      "primitives": [
+        "@base-ui/react/popover"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "popover",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/popover.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "progress.tsx",
+      "sourceHash": "733ea920f5aad93e751994ce81c94eaf19fde511fba3bafec31e989822faf722",
+      "astHash": "74c7be7c04a8e34a39654c5ffc6e7d5d7b88dcdacd0c00080724cf9141290205",
+      "imports": [
+        "@base-ui/react/progress",
+        "cn"
+      ],
+      "exports": [
+        "Progress",
+        "ProgressIndicator",
+        "ProgressLabel",
+        "ProgressTrack",
+        "ProgressValue"
+      ],
+      "components": [
+        "Progress",
+        "ProgressIndicator",
+        "ProgressLabel",
+        "ProgressTrack",
+        "ProgressValue"
+      ],
+      "props": [
+        "children",
+        "className",
+        "props",
+        "value"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/progress"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "progress",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/progress.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "radio-group.tsx",
+      "sourceHash": "2f0b49189446ebbc10695b85f04fde9237751722c70c8241284ddba50d514ba9",
+      "astHash": "8feff94417994689b94dc082081bc67b993009e07cc5ee2b409579b84c782ea9",
+      "imports": [
+        "@base-ui/react/radio",
+        "@base-ui/react/radio-group",
+        "cn"
+      ],
+      "exports": [
+        "RadioGroup",
+        "RadioGroupItem"
+      ],
+      "components": [
+        "RadioGroup",
+        "RadioGroupItem"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/radio",
+        "@base-ui/react/radio-group"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "radio-group",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/radio-group.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "schema-form.tsx",
+      "sourceHash": "9efe8d9c02aa43d7719ac575b405cf5be4028229a78ff57fc30ef7e27a0207a2",
+      "astHash": "bc5699c1e9c529797f1fc990bfa73651b406a877cb72542024d0b2e4e5218ddd",
+      "imports": [
+        "./input",
+        "@radix-ui/react-checkbox",
+        "@radix-ui/react-switch",
+        "react"
+      ],
+      "exports": [
+        "SchemaForm"
+      ],
+      "components": [
+        "SchemaForm"
+      ],
+      "props": [
+        "disabled",
+        "errors",
+        "fields",
+        "onChange",
+        "values"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@radix-ui/react-checkbox",
+        "@radix-ui/react-switch"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "schema-form",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "uai",
+        "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+        "path": "registry/components/schema-form.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "select.tsx",
+      "sourceHash": "b2643775904e40babfc94b214b026e7d0d385c9616f2c919bdce2a3a31442d2d",
+      "astHash": "fa810612068e850a7fd8fbaad00728464ea2e32a4ebfb16a66858689daa0c587",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "@base-ui/react/select",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "Select",
+        "SelectContent",
+        "SelectGroup",
+        "SelectItem",
+        "SelectLabel",
+        "SelectScrollDownButton",
+        "SelectScrollUpButton",
+        "SelectSeparator",
+        "SelectTrigger",
+        "SelectValue"
+      ],
+      "components": [
+        "Select",
+        "SelectContent",
+        "SelectGroup",
+        "SelectItem",
+        "SelectLabel",
+        "SelectScrollDownButton",
+        "SelectScrollUpButton",
+        "SelectSeparator",
+        "SelectTrigger",
+        "SelectValue"
+      ],
+      "props": [
+        "align",
+        "alignItemWithTrigger",
+        "alignOffset",
+        "children",
+        "className",
+        "props",
+        "side",
+        "sideOffset",
+        "size"
+      ],
+      "tokens": [
+        "--anchor-width",
+        "--available-height",
+        "--transform-origin"
+      ],
+      "primitives": [
+        "@base-ui/react/select"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "select",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/select.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "separator.tsx",
+      "sourceHash": "de80118dced4a11b876a8009c36d4ed3e197ab9dbcdb5a14f6c3d8948163ed58",
+      "astHash": "6ada50920b931f7ad06b96352110c0e16336eb74da7efc1e145cafc4b2736e3c",
+      "imports": [
+        "@base-ui/react/separator",
+        "cn"
+      ],
+      "exports": [
+        "Separator"
+      ],
+      "components": [
+        "Separator"
+      ],
+      "props": [
+        "className",
+        "orientation",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/separator"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "separator",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/separator.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "sheet.tsx",
+      "sourceHash": "d2ad48f71d7fe664854209d761b2ce5901c9b1407f1c2b517a483253266d365c",
+      "astHash": "6b0fb66fb8f75980687e000006cf30c26d34c0c9f92b0d43488cb7e61087a039",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "./button",
+        "@base-ui/react/dialog",
+        "lucide-react",
+        "react"
+      ],
+      "exports": [
+        "Sheet",
+        "SheetClose",
+        "SheetContent",
+        "SheetDescription",
+        "SheetFooter",
+        "SheetHeader",
+        "SheetTitle",
+        "SheetTrigger"
+      ],
+      "components": [
+        "Sheet",
+        "SheetClose",
+        "SheetContent",
+        "SheetDescription",
+        "SheetFooter",
+        "SheetHeader",
+        "SheetTitle",
+        "SheetTrigger"
+      ],
+      "props": [
+        "children",
+        "className",
+        "props",
+        "showCloseButton",
+        "side"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/dialog"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "sheet",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/sheet.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "skeleton.tsx",
+      "sourceHash": "335c31b596ede04677158102adbc7c541998e708623815ac20f6ed4f59129564",
+      "astHash": "884ed92036dd5e898e7048cb547897d8173c60277db14aedcae1437b939cf1c2",
+      "imports": [
+        "cn"
+      ],
+      "exports": [
+        "Skeleton"
+      ],
+      "components": [
+        "Skeleton"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "skeleton",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/skeleton.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "slider.tsx",
+      "sourceHash": "bff7304e3e1c0e7da9a3cf24a70a8bc54f5c4979d442dcc56c2362ed10b27931",
+      "astHash": "a464b0b24e12359228638cfd7079cb94e8d78463be87afa0e2c134f20d880cbf",
+      "imports": [
+        "@base-ui/react/slider",
+        "cn"
+      ],
+      "exports": [
+        "Slider"
+      ],
+      "components": [
+        "Slider"
+      ],
+      "props": [
+        "className",
+        "defaultValue",
+        "max",
+        "min",
+        "props",
+        "value"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/slider"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "slider",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/slider.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "spinner.tsx",
+      "sourceHash": "d8ff8cb260b459717be310206b4d99c0b64b423392310802ce8d10d1f23ff7c0",
+      "astHash": "d7859b285087a67b6d3751d67645f06c92d3e9cc7798c59b8c571937165170ea",
+      "imports": [
+        "cn",
+        "lucide-react"
+      ],
+      "exports": [
+        "Spinner"
+      ],
+      "components": [
+        "Spinner"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "spinner",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/spinner.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "switch.tsx",
+      "sourceHash": "0c7ff050608bc75f3bfdbc47ca88d32c1bb1179dc633635c2a1f251060368a1c",
+      "astHash": "5f33401cc06b0cf86d35dbbb9a61fa28474f9b3d11e4cffaa0b49dc8b21c5c39",
+      "imports": [
+        "@base-ui/react/switch",
+        "cn"
+      ],
+      "exports": [
+        "Switch"
+      ],
+      "components": [
+        "Switch"
+      ],
+      "props": [
+        "className",
+        "props",
+        "size"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/switch"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "switch",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/switch.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "table.tsx",
+      "sourceHash": "77239066498ff81075f50b076cf1256ea2683cbe1847b2af2fb851b206c10f61",
+      "astHash": "c1a8bb9d8a789613854c45449d69091f464099acf26b27ed17a55c1ca4a2cad7",
+      "imports": [
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Table",
+        "TableBody",
+        "TableCaption",
+        "TableCell",
+        "TableFooter",
+        "TableHead",
+        "TableHeader",
+        "TableRow"
+      ],
+      "components": [
+        "Table",
+        "TableBody",
+        "TableCaption",
+        "TableCell",
+        "TableFooter",
+        "TableHead",
+        "TableHeader",
+        "TableRow"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "table",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/table.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "tabs.tsx",
+      "sourceHash": "f6ccba96c72dda231a22ea0a88b43365c14eb9dc2a4f66f1b1d4926187e1da19",
+      "astHash": "267e6bfcf5e7ba88494528dbbe8d14a8347ff74e06c1af9b846ec86cbcc92023",
+      "imports": [
+        "@base-ui/react/tabs",
+        "class-variance-authority",
+        "cn"
+      ],
+      "exports": [
+        "Tabs",
+        "TabsContent",
+        "TabsList",
+        "TabsTrigger",
+        "tabsListVariants"
+      ],
+      "components": [
+        "Tabs",
+        "TabsContent",
+        "TabsList",
+        "TabsTrigger"
+      ],
+      "props": [
+        "className",
+        "orientation",
+        "props",
+        "variant"
+      ],
+      "tokens": [],
+      "primitives": [
+        "@base-ui/react/tabs"
+      ],
+      "variants": {
+        "variant": [
+          "default",
+          "line"
+        ]
+      },
+      "portalCalls": [],
+      "name": "tabs",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/tabs.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "textarea.tsx",
+      "sourceHash": "95fc84ff241886ef1d678d13e6a86e232dfbf861bff88d9462254403d6c2077d",
+      "astHash": "893486d352f5c26268523526c50d2db149b821ebb2d84ad322e1d1533fc7f9ff",
+      "imports": [
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "Textarea"
+      ],
+      "components": [
+        "Textarea"
+      ],
+      "props": [
+        "className",
+        "props"
+      ],
+      "tokens": [],
+      "primitives": [],
+      "variants": {},
+      "portalCalls": [],
+      "name": "textarea",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/textarea.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "toggle.tsx",
+      "sourceHash": "41e878e696b9a3345f9399a8c71e93d27f51c06dedd2ad861bc95f7103c57d71",
+      "astHash": "119279c2057e578a0ca1e1d0df48d32a1b9961b9e6e40976412de0cfa0a187d0",
+      "imports": [
+        "@base-ui/react/toggle",
+        "class-variance-authority",
+        "cn"
+      ],
+      "exports": [
+        "Toggle",
+        "toggleVariants"
+      ],
+      "components": [
+        "Toggle"
+      ],
+      "props": [
+        "className",
+        "props",
+        "size",
+        "variant"
+      ],
+      "tokens": [
+        "--radius-md"
+      ],
+      "primitives": [
+        "@base-ui/react/toggle"
+      ],
+      "variants": {
+        "size": [
+          "default",
+          "sm",
+          "lg"
+        ],
+        "variant": [
+          "default",
+          "outline"
+        ]
+      },
+      "portalCalls": [],
+      "name": "toggle",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/toggle.tsx"
+      },
+      "storyStatus": "generated"
+    },
+    {
+      "filename": "toggle-group.tsx",
+      "sourceHash": "bf9dbb9e89787d1c2ce8edb29998613bc3b9bd7b5618a2c967f0dd5c195df767",
+      "astHash": "36be46859d0aee28ae5f989577e0711d3dca3918335be7a253b980d66ce41f07",
+      "imports": [
+        "./toggle",
+        "@base-ui/react/toggle",
+        "@base-ui/react/toggle-group",
+        "class-variance-authority",
+        "cn",
+        "react"
+      ],
+      "exports": [
+        "ToggleGroup",
+        "ToggleGroupItem"
+      ],
+      "components": [
+        "ToggleGroup",
+        "ToggleGroupItem"
+      ],
+      "props": [
+        "children",
+        "className",
+        "orientation",
+        "props",
+        "size",
+        "spacing",
+        "variant"
+      ],
+      "tokens": [
+        "--gap",
+        "--radius-md",
+        "--spacing"
+      ],
+      "primitives": [
+        "@base-ui/react/toggle",
+        "@base-ui/react/toggle-group"
+      ],
+      "variants": {},
+      "portalCalls": [],
+      "name": "toggle-group",
+      "portalSensitive": false,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/x3/components/ui/toggle-group.tsx"
+      },
+      "storyStatus": "fixture-required"
+    },
+    {
+      "filename": "tooltip.tsx",
+      "sourceHash": "ccde3d28614b74fa5ea75c804f19a7cb018dc758a98618064f22e62e74d9b9f2",
+      "astHash": "b3ecfc5ad9852b9017984e0be6aba26fae6bfd6a6eaa10c8f1af3bdf01a6fc84",
+      "imports": [
+        "../lib/utils",
+        "../providers/uai-provider",
+        "@base-ui/react/tooltip"
+      ],
+      "exports": [
+        "Tooltip",
+        "TooltipContent",
+        "TooltipProvider",
+        "TooltipTrigger"
+      ],
+      "components": [
+        "Tooltip",
+        "TooltipContent",
+        "TooltipProvider",
+        "TooltipTrigger"
+      ],
+      "props": [
+        "align",
+        "alignOffset",
+        "children",
+        "className",
+        "delay",
+        "props",
+        "side",
+        "sideOffset"
+      ],
+      "tokens": [
+        "--transform-origin"
+      ],
+      "primitives": [
+        "@base-ui/react/tooltip"
+      ],
+      "variants": {},
+      "portalCalls": [
+        "useUaiPortalContainer"
+      ],
+      "name": "tooltip",
+      "portalSensitive": true,
+      "provenance": {
+        "repository": "mosaico",
+        "sha": "d6a40fd7fe606968d06a427021a3dba0b02a7595",
+        "path": "apps/studio/components/ui/tooltip.tsx"
+      },
+      "storyStatus": "fixture-required"
+    }
+  ]
+}

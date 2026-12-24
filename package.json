@@ -34,7 +34,10 @@
     "ui:typecheck": "pnpm --filter @rodkisten/uai-ui typecheck",
     "ladle:dev": "pnpm --filter @rodkisten/uai-ladle dev",
     "ladle:build": "pnpm --filter @rodkisten/uai-ladle build",
-    "ladle:typecheck": "pnpm --filter @rodkisten/uai-ladle typecheck"
+    "ladle:typecheck": "pnpm --filter @rodkisten/uai-ladle typecheck",
+    "ui:stories": "node tooling/component-intelligence/generate.mjs",
+    "ui:stories:check": "node tooling/component-intelligence/generate.mjs --check",
+    "ui:stories:test": "pnpm --filter @rodkisten/uai-story-generator test"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",
@@ -73,7 +76,8 @@
     "typescript": "7.1.2",
     "vite": "latest",
     "vitest": "latest",
-    "@rodkisten/uai-component-scanner": "workspace:*"
+    "@rodkisten/uai-component-scanner": "workspace:*",
+    "@rodkisten/uai-story-generator": "workspace:*"
   },
   "version": "0.1.0",
   "exports": {

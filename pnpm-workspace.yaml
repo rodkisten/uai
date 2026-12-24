@@ -1,4 +1,5 @@
 packages:
+  - packages/story-generator
   - apps/ladle
   - packages/tokens
   - packages/ui

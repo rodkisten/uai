@@ -33,3 +33,7 @@ export * from "./components/textarea";
 export * from "./components/toggle";
 export * from "./components/toggle-group";
 export * from "./components/tooltip";
+export * from "./components/code-editor";
+export * from "./components/file-tree";
+export * from "./components/object-inspector";
+export * from "./components/schema-form";

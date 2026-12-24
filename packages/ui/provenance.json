@@ -336,5 +336,45 @@
     "destination": "packages/ui/src/components/context-menu.tsx",
     "portalComponents": 2,
     "currentHash": "dba16c2c936544a21a35c9db9e92c5dd67facce6048479f509e6b235f41896fb"
+  },
+  {
+    "component": "code-editor",
+    "repository": "uai",
+    "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+    "path": "registry/components/code-editor.tsx",
+    "sourceHash": "617b50f02e6edf9ffa93b9a6fdf0d976dd8dc2a2ace53c4ac23f1ccbbda11655",
+    "importedHash": "0ce7438f73ad42f8ce7952919cc6db26608e9c4601126b7055dc54e59eb7a63e",
+    "destination": "packages/ui/src/components/code-editor.tsx",
+    "currentHash": "0ce7438f73ad42f8ce7952919cc6db26608e9c4601126b7055dc54e59eb7a63e"
+  },
+  {
+    "component": "file-tree",
+    "repository": "uai",
+    "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+    "path": "registry/components/file-tree.tsx",
+    "sourceHash": "d2fd5f85cb1e84b8868b247a7bc6bb14be51c34070b17e940b880156a0a8cf57",
+    "importedHash": "d2fd5f85cb1e84b8868b247a7bc6bb14be51c34070b17e940b880156a0a8cf57",
+    "destination": "packages/ui/src/components/file-tree.tsx",
+    "currentHash": "d2fd5f85cb1e84b8868b247a7bc6bb14be51c34070b17e940b880156a0a8cf57"
+  },
+  {
+    "component": "object-inspector",
+    "repository": "uai",
+    "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+    "path": "registry/components/object-inspector.tsx",
+    "sourceHash": "3e82a98a50c5681b1b0d576eba35a8cb623222d58044caac6ad82d78c21d8604",
+    "importedHash": "3e82a98a50c5681b1b0d576eba35a8cb623222d58044caac6ad82d78c21d8604",
+    "destination": "packages/ui/src/components/object-inspector.tsx",
+    "currentHash": "77f32ec74b9f35497246647a381ccca881912683ef511eba6f260115b58124be"
+  },
+  {
+    "component": "schema-form",
+    "repository": "uai",
+    "sha": "0843973289534bc330635eca9f6800ddeb50b0a2",
+    "path": "registry/components/schema-form.tsx",
+    "sourceHash": "67ecb2e02eb9732e7f3f92a2879457096713b4f37037e211851709c120efdf93",
+    "importedHash": "9efe8d9c02aa43d7719ac575b405cf5be4028229a78ff57fc30ef7e27a0207a2",
+    "destination": "packages/ui/src/components/schema-form.tsx",
+    "currentHash": "9efe8d9c02aa43d7719ac575b405cf5be4028229a78ff57fc30ef7e27a0207a2"
   }
 ]
