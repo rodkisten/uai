@@ -1,11 +1,11 @@
-import { createHash } from 'node:crypto';
-import ts from 'typescript-ast';
+import { createHash } from "node:crypto";
+import ts from "typescript-ast";
 
 /**
  * @param {string} value
  */
 export function hash(value) {
-  return createHash('sha256').update(value).digest('hex');
+  return createHash("sha256").update(value).digest("hex");
 }
 
 function createMetadata() {
@@ -37,7 +37,7 @@ function collectImport(node, ast, metadata) {
 
   metadata.imports.add(specifier);
 
-  if (specifier.startsWith('@radix-ui/') || specifier.startsWith('@base-ui/')) {
+  if (specifier.startsWith("@radix-ui/") || specifier.startsWith("@base-ui/")) {
     metadata.primitives.add(specifier);
   }
 }
@@ -75,11 +75,15 @@ function collectDeclaration(node, metadata) {
     metadata.components.add(name);
   }
 
-  const declaration = ts.isVariableDeclaration(node) ? node.parent.parent : node;
+  const declaration = ts.isVariableDeclaration(node)
+    ? node.parent.parent
+    : node;
 
   if (
     ts.canHaveModifiers(declaration) &&
-    ts.getModifiers(declaration)?.some((modifier) => modifier.kind === ts.SyntaxKind.ExportKeyword)
+    ts
+      .getModifiers(declaration)
+      ?.some((modifier) => modifier.kind === ts.SyntaxKind.ExportKeyword)
   ) {
     metadata.exports.add(name);
   }
@@ -109,20 +113,25 @@ function collectVariants(object, ast, metadata) {
   for (const property of object.properties) {
     if (
       !ts.isPropertyAssignment(property) ||
-      property.name.getText(ast) !== 'variants' ||
+      property.name.getText(ast) !== "variants" ||
       !ts.isObjectLiteralExpression(property.initializer)
     ) {
       continue;
     }
 
     for (const variant of property.initializer.properties) {
-      if (!ts.isPropertyAssignment(variant) || !ts.isObjectLiteralExpression(variant.initializer)) {
+      if (
+        !ts.isPropertyAssignment(variant) ||
+        !ts.isObjectLiteralExpression(variant.initializer)
+      ) {
         continue;
       }
 
       metadata.variants.set(
         variant.name.getText(ast),
-        variant.initializer.properties.map((item) => item.name?.getText(ast) ?? ''),
+        variant.initializer.properties.map(
+          (item) => item.name?.getText(ast) ?? "",
+        ),
       );
     }
   }
@@ -144,7 +153,7 @@ function collectCall(node, ast, metadata) {
 
   const config = node.arguments[1];
 
-  if (name === 'cva' && config && ts.isObjectLiteralExpression(config)) {
+  if (name === "cva" && config && ts.isObjectLiteralExpression(config)) {
     collectVariants(config, ast, metadata);
   }
 }
@@ -156,7 +165,11 @@ function collectCall(node, ast, metadata) {
 function collectFingerprint(node, metadata) {
   metadata.structure.push(node.kind);
 
-  if (ts.isIdentifier(node) || ts.isStringLiteralLike(node) || ts.isNumericLiteral(node)) {
+  if (
+    ts.isIdentifier(node) ||
+    ts.isStringLiteralLike(node) ||
+    ts.isNumericLiteral(node)
+  ) {
     metadata.structure.push(node.text);
   }
 }
@@ -171,7 +184,7 @@ export function scanComponent(filename, source) {
     source,
     ts.ScriptTarget.Latest,
     true,
-    filename.endsWith('.jsx') ? ts.ScriptKind.JSX : ts.ScriptKind.TSX,
+    filename.endsWith(".jsx") ? ts.ScriptKind.JSX : ts.ScriptKind.TSX,
   );
 
   const metadata = createMetadata();

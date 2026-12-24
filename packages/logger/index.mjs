@@ -1,20 +1,23 @@
-import { performance } from 'node:perf_hooks';
-import { stripVTControlCharacters } from 'node:util';
+import { performance } from "node:perf_hooks";
+import { stripVTControlCharacters } from "node:util";
 
 export const isCI = Boolean(process.env.CI || process.env.GITHUB_ACTIONS);
-export const isGitHubActions = process.env.GITHUB_ACTIONS === 'true';
+export const isGitHubActions = process.env.GITHUB_ACTIONS === "true";
 
-const hasNoColor = process.env.NO_COLOR !== undefined && process.env.NO_COLOR !== '';
+const hasNoColor =
+  process.env.NO_COLOR !== undefined && process.env.NO_COLOR !== "";
 const supportsColor =
   !hasNoColor &&
-  process.env.FORCE_COLOR !== '0' &&
-  (Boolean(process.env.FORCE_COLOR) || Boolean(process.stdout.isTTY) || isGitHubActions);
+  process.env.FORCE_COLOR !== "0" &&
+  (Boolean(process.env.FORCE_COLOR) ||
+    Boolean(process.stdout.isTTY) ||
+    isGitHubActions);
 
 const code = (open, close) => (str) =>
   supportsColor ? `\x1b[${open}m${String(str)}\x1b[${close}m` : String(str);
 
 export const ansi = {
-  reset: (str = '') => (supportsColor ? `\x1b[0m${String(str)}` : String(str)),
+  reset: (str = "") => (supportsColor ? `\x1b[0m${String(str)}` : String(str)),
   bold: code(1, 22),
   dim: code(2, 22),
   italic: code(3, 23),
@@ -37,12 +40,12 @@ export const ansi = {
 };
 
 export const badge = {
-  run: (label = 'RUN') => ansi.bold(ansi.bgCyan(ansi.black(` ${label} `))),
-  pass: (label = 'PASS') => ansi.bold(ansi.bgGreen(ansi.black(` ${label} `))),
-  warn: (label = 'WARN') => ansi.bold(ansi.bgYellow(ansi.black(` ${label} `))),
-  fail: (label = 'FAIL') => ansi.bold(ansi.bgRed(ansi.white(` ${label} `))),
-  info: (label = 'INFO') => ansi.bold(ansi.bgBlue(ansi.white(` ${label} `))),
-  skip: (label = 'SKIP') => ansi.bold(ansi.bgMagenta(ansi.white(` ${label} `))),
+  run: (label = "RUN") => ansi.bold(ansi.bgCyan(ansi.black(` ${label} `))),
+  pass: (label = "PASS") => ansi.bold(ansi.bgGreen(ansi.black(` ${label} `))),
+  warn: (label = "WARN") => ansi.bold(ansi.bgYellow(ansi.black(` ${label} `))),
+  fail: (label = "FAIL") => ansi.bold(ansi.bgRed(ansi.white(` ${label} `))),
+  info: (label = "INFO") => ansi.bold(ansi.bgBlue(ansi.white(` ${label} `))),
+  skip: (label = "SKIP") => ansi.bold(ansi.bgMagenta(ansi.white(` ${label} `))),
   step: (label) => ansi.bold(ansi.bgWhite(ansi.black(` ${label} `))),
 };
 
@@ -55,7 +58,10 @@ function stripAnsi(str) {
 }
 
 function escapeGitHubCommandValue(value) {
-  return String(value).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A');
+  return String(value)
+    .replace(/%/g, "%25")
+    .replace(/\r/g, "%0D")
+    .replace(/\n/g, "%0A");
 }
 
 function fitToTerminal(text, reserve = 6) {
@@ -67,7 +73,7 @@ function fitToTerminal(text, reserve = 6) {
   return `${plain.slice(0, maxWidth - 1)}…`;
 }
 
-const SPINNER_FRAMES = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏'];
+const SPINNER_FRAMES = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"];
 
 class LocalSpinner {
   constructor(text, startTime = performance.now()) {
@@ -103,7 +109,7 @@ class LocalSpinner {
   }
 
   clearLine() {
-    if (this.active) process.stdout.write('\r\x1b[2K');
+    if (this.active) process.stdout.write("\r\x1b[2K");
   }
 
   stop(finalLine) {
@@ -117,7 +123,7 @@ class LocalSpinner {
 }
 
 export class AgentReporter {
-  constructor(title = 'AGENT', subtitle = '') {
+  constructor(title = "AGENT", subtitle = "") {
     this.title = title;
     this.subtitle = subtitle;
     this.startTime = performance.now();
@@ -135,12 +141,14 @@ export class AgentReporter {
 
   banner() {
     const tag = badge.run(this.title);
-    const sub = this.subtitle ? ` ${ansi.dim('·')} ${ansi.cyan(this.subtitle)}` : '';
+    const sub = this.subtitle
+      ? ` ${ansi.dim("·")} ${ansi.cyan(this.subtitle)}`
+      : "";
     const mode = isGitHubActions
-      ? ansi.dim('[GitHub Actions CI]')
+      ? ansi.dim("[GitHub Actions CI]")
       : isCI
-        ? ansi.dim('[CI]')
-        : ansi.dim('[Interactive TTY]');
+        ? ansi.dim("[CI]")
+        : ansi.dim("[Interactive TTY]");
     this._writeLine(`\n${tag}${sub} ${mode}\n`);
   }
 
@@ -150,49 +158,59 @@ export class AgentReporter {
     if (this.activeSpinner) this.activeSpinner.render();
   }
 
-  pass(title, detail = '') {
-    const suffix = detail ? ` ${ansi.dim('→')} ${ansi.dim(detail)}` : '';
-    this._writeLine(`  ${badge.pass()} ${ansi.bold(title)}${suffix}${this._elapsedTag()}`);
+  pass(title, detail = "") {
+    const suffix = detail ? ` ${ansi.dim("→")} ${ansi.dim(detail)}` : "";
+    this._writeLine(
+      `  ${badge.pass()} ${ansi.bold(title)}${suffix}${this._elapsedTag()}`,
+    );
   }
 
-  info(title, detail = '') {
-    const suffix = detail ? ` ${ansi.dim('·')} ${ansi.gray(detail)}` : '';
+  info(title, detail = "") {
+    const suffix = detail ? ` ${ansi.dim("·")} ${ansi.gray(detail)}` : "";
     this._writeLine(`  ${badge.info()} ${title}${suffix}${this._elapsedTag()}`);
   }
 
-  skip(title, reason = '') {
-    const suffix = reason ? ` ${ansi.dim(`(${reason})`)}` : '';
-    this._writeLine(`  ${badge.skip()} ${ansi.dim(title)}${suffix}${this._elapsedTag()}`);
+  skip(title, reason = "") {
+    const suffix = reason ? ` ${ansi.dim(`(${reason})`)}` : "";
+    this._writeLine(
+      `  ${badge.skip()} ${ansi.dim(title)}${suffix}${this._elapsedTag()}`,
+    );
   }
 
-  warn(title, detail = '') {
-    const suffix = detail ? ` ${ansi.dim('→')} ${ansi.yellow(detail)}` : '';
-    this._writeLine(`  ${badge.warn()} ${ansi.yellow(title)}${suffix}${this._elapsedTag()}`);
+  warn(title, detail = "") {
+    const suffix = detail ? ` ${ansi.dim("→")} ${ansi.yellow(detail)}` : "";
+    this._writeLine(
+      `  ${badge.warn()} ${ansi.yellow(title)}${suffix}${this._elapsedTag()}`,
+    );
     if (isGitHubActions) {
-      const msg = escapeGitHubCommandValue(`${title}${detail ? ` - ${detail}` : ''}`);
+      const msg = escapeGitHubCommandValue(
+        `${title}${detail ? ` - ${detail}` : ""}`,
+      );
       process.stdout.write(`::warning::${msg}\n`);
     }
   }
 
-  fail(title, detail = '') {
-    const suffix = detail ? ` ${ansi.dim('→')} ${ansi.red(detail)}` : '';
+  fail(title, detail = "") {
+    const suffix = detail ? ` ${ansi.dim("→")} ${ansi.red(detail)}` : "";
     this._writeLine(
       `  ${badge.fail()} ${ansi.red(ansi.bold(title))}${suffix}${this._elapsedTag()}`,
     );
     if (isGitHubActions) {
-      const msg = escapeGitHubCommandValue(`${title}${detail ? ` - ${detail}` : ''}`);
+      const msg = escapeGitHubCommandValue(
+        `${title}${detail ? ` - ${detail}` : ""}`,
+      );
       process.stdout.write(`::error::${msg}\n`);
     }
   }
 
   kvTable(rows) {
-    if (!rows || typeof rows !== 'object') return;
+    if (!rows || typeof rows !== "object") return;
     const entries = Array.isArray(rows) ? rows : Object.entries(rows);
     if (!entries.length) return;
     const maxKeyLen = Math.max(...entries.map(([k]) => String(k).length));
     for (const [key, value] of entries) {
       this._writeLine(
-        `    ${ansi.dim(String(key).padEnd(maxKeyLen))}  ${ansi.cyan(String(value ?? ''))}`,
+        `    ${ansi.dim(String(key).padEnd(maxKeyLen))}  ${ansi.cyan(String(value ?? ""))}`,
       );
     }
   }
@@ -204,17 +222,24 @@ export class AgentReporter {
     this.stepStartStack.push(stepStart);
 
     if (useGitHubGroup) {
-      process.stdout.write(`::group::${escapeGitHubCommandValue(stripAnsi(label))}\n`);
+      process.stdout.write(
+        `::group::${escapeGitHubCommandValue(stripAnsi(label))}\n`,
+      );
     } else if (!isCI && process.stdout.isTTY && isRootStep) {
-      this.activeSpinner = new LocalSpinner(ansi.bold(label), stepStart).start();
+      this.activeSpinner = new LocalSpinner(
+        ansi.bold(label),
+        stepStart,
+      ).start();
     } else {
-      this._writeLine(`${badge.step('STEP')} ${ansi.bold(label)}`);
+      this._writeLine(`${badge.step("STEP")} ${ansi.bold(label)}`);
     }
 
     const ctx = {
       status: (msg) => {
         if (this.activeSpinner) {
-          this.activeSpinner.update(`${ansi.bold(label)} ${ansi.dim('·')} ${ansi.cyan(msg)}`);
+          this.activeSpinner.update(
+            `${ansi.bold(label)} ${ansi.dim("·")} ${ansi.cyan(msg)}`,
+          );
         } else {
           this.info(msg);
         }
@@ -229,25 +254,37 @@ export class AgentReporter {
 
     try {
       const result = await fn(ctx);
-      const duration = ansi.dim(`(${formatDuration(performance.now() - stepStart)})`);
+      const duration = ansi.dim(
+        `(${formatDuration(performance.now() - stepStart)})`,
+      );
 
       if (this.activeSpinner && isRootStep) {
-        this.activeSpinner.stop(`${badge.pass('DONE')} ${ansi.bold(label)} ${duration}`);
+        this.activeSpinner.stop(
+          `${badge.pass("DONE")} ${ansi.bold(label)} ${duration}`,
+        );
         this.activeSpinner = null;
       } else {
-        this._writeLine(`  ${badge.pass('DONE')} ${ansi.bold(label)} ${duration}`);
+        this._writeLine(
+          `  ${badge.pass("DONE")} ${ansi.bold(label)} ${duration}`,
+        );
       }
 
       return result;
     } catch (err) {
-      const duration = ansi.dim(`(${formatDuration(performance.now() - stepStart)})`);
+      const duration = ansi.dim(
+        `(${formatDuration(performance.now() - stepStart)})`,
+      );
       const errMsg = err instanceof Error ? err.message : String(err);
 
       if (this.activeSpinner && isRootStep) {
-        this.activeSpinner.stop(`${badge.fail('FAIL')} ${ansi.bold(label)} ${duration}`);
+        this.activeSpinner.stop(
+          `${badge.fail("FAIL")} ${ansi.bold(label)} ${duration}`,
+        );
         this.activeSpinner = null;
       } else {
-        this._writeLine(`  ${badge.fail('FAIL')} ${ansi.bold(label)} ${duration}`);
+        this._writeLine(
+          `  ${badge.fail("FAIL")} ${ansi.bold(label)} ${duration}`,
+        );
       }
 
       if (isGitHubActions) {
@@ -257,52 +294,57 @@ export class AgentReporter {
     } finally {
       this.stepStartStack.pop();
       if (useGitHubGroup) {
-        process.stdout.write('::endgroup::\n');
+        process.stdout.write("::endgroup::\n");
       }
     }
   }
 
-  summary(statusOrMetrics = 'success', maybeMetrics = {}) {
-    const isStatusStr = typeof statusOrMetrics === 'string';
-    const status = isStatusStr ? statusOrMetrics : 'success';
+  summary(statusOrMetrics = "success", maybeMetrics = {}) {
+    const isStatusStr = typeof statusOrMetrics === "string";
+    const status = isStatusStr ? statusOrMetrics : "success";
     const metrics = isStatusStr ? maybeMetrics : statusOrMetrics;
 
     const total = formatDuration(performance.now() - this.startTime);
     const header =
-      status === 'success'
-        ? badge.pass('SUCCESS')
-        : status === 'warn'
-          ? badge.warn('COMPLETED WITH WARNINGS')
-          : badge.fail('FAILED');
+      status === "success"
+        ? badge.pass("SUCCESS")
+        : status === "warn"
+          ? badge.warn("COMPLETED WITH WARNINGS")
+          : badge.fail("FAILED");
 
-    this._writeLine(`\n\n${header} ${ansi.dim('in')} ${ansi.bold(total)}`);
+    this._writeLine(`\n\n${header} ${ansi.dim("in")} ${ansi.bold(total)}`);
     this.kvTable(metrics);
-    process.stdout.write('\n');
+    process.stdout.write("\n");
   }
 
   cmdBlock(cmd, args = [], { maxLines = 3, width = 64 } = {}) {
     const formatArg = (arg) => {
-      const str = String(arg ?? '');
+      const str = String(arg ?? "");
       return /[\s"'$`\\]/.test(str) ? JSON.stringify(str) : str;
     };
     const tokens = [String(cmd), ...args.map(formatArg)];
 
     if (isGitHubActions) {
-      this._writeLine(`\n  ${ansi.dim('→')} ${badge.run('RUN')} ${ansi.cyan(tokens.join(' '))}`);
+      this._writeLine(
+        `\n  ${ansi.dim("→")} ${badge.run("RUN")} ${ansi.cyan(tokens.join(" "))}`,
+      );
       return;
     }
 
-    const lineWidth = Math.max(40, Math.min(process.stdout.columns || width, 88) - 4);
-    const divider = `  ${ansi.dim(ansi.gray('·'.repeat(lineWidth)))}`;
-    const tag = badge.run('RUN');
-    const padIndent = '       ';
+    const lineWidth = Math.max(
+      40,
+      Math.min(process.stdout.columns || width, 88) - 4,
+    );
+    const divider = `  ${ansi.dim(ansi.gray("·".repeat(lineWidth)))}`;
+    const tag = badge.run("RUN");
+    const padIndent = "       ";
 
     const lines = [];
-    let currentLine = '';
+    let currentLine = "";
 
     const appendRemainingArgs = (token, index, prefix, available) => {
       const remaining = tokens.length - index;
-      const suffix = ` … (+${remaining} arg${remaining > 1 ? 's' : ''})`;
+      const suffix = ` … (+${remaining} arg${remaining > 1 ? "s" : ""})`;
       const base = currentLine || token;
       const trimmed = base.slice(0, Math.max(10, available - suffix.length));
       lines.push(`${prefix}${ansi.cyan(trimmed)}${ansi.dim(suffix)}`);
@@ -310,7 +352,7 @@ export class AgentReporter {
 
     for (let i = 0; i < tokens.length; i++) {
       const token = tokens[i];
-      const prefix = lines.length === 0 ? '' : padIndent;
+      const prefix = lines.length === 0 ? "" : padIndent;
       const available = lineWidth - (lines.length === 0 ? 6 : padIndent.length);
 
       const candidate = currentLine ? `${currentLine} ${token}` : token;
@@ -320,22 +362,27 @@ export class AgentReporter {
       } else {
         if (lines.length === maxLines - 1) {
           appendRemainingArgs(token, i, prefix, available);
-          currentLine = '';
+          currentLine = "";
           break;
         }
 
         if (currentLine) {
           lines.push(`${prefix}${ansi.cyan(currentLine)}`);
-          currentLine = token.length > available ? `${token.slice(0, available - 1)}…` : token;
+          currentLine =
+            token.length > available
+              ? `${token.slice(0, available - 1)}…`
+              : token;
         } else {
-          lines.push(`${prefix}${ansi.cyan(`${token.slice(0, available - 1)}…`)}`);
-          currentLine = '';
+          lines.push(
+            `${prefix}${ansi.cyan(`${token.slice(0, available - 1)}…`)}`,
+          );
+          currentLine = "";
         }
       }
     }
 
     if (currentLine && lines.length < maxLines) {
-      const prefix = lines.length === 0 ? '' : padIndent;
+      const prefix = lines.length === 0 ? "" : padIndent;
       lines.push(`${prefix}${ansi.cyan(currentLine)}`);
     }
 
@@ -348,4 +395,4 @@ export class AgentReporter {
   }
 }
 
-export const defaultLogger = new AgentReporter('EXEC');
+export const defaultLogger = new AgentReporter("EXEC");

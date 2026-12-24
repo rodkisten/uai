@@ -1,10 +1,10 @@
-import assert from 'node:assert/strict';
-import test from 'node:test';
-import { scanComponent } from './index.mjs';
+import assert from "node:assert/strict";
+import test from "node:test";
+import { scanComponent } from "./index.mjs";
 
-test('extracts primitives, exports and variants', () => {
+test("extracts primitives, exports and variants", () => {
   const result = scanComponent(
-    'button.tsx',
+    "button.tsx",
     `
       import { Button as Primitive } from "@base-ui/react/button";
       const styles = cva("", {
@@ -18,15 +18,15 @@ test('extracts primitives, exports and variants', () => {
     `,
   );
 
-  assert.deepEqual(result.exports, ['Button']);
-  assert.deepEqual(result.props, ['disabled', 'size']);
-  assert.deepEqual(result.variants.size, ['sm', 'lg']);
-  assert.deepEqual(result.primitives, ['@base-ui/react/button']);
+  assert.deepEqual(result.exports, ["Button"]);
+  assert.deepEqual(result.props, ["disabled", "size"]);
+  assert.deepEqual(result.variants.size, ["sm", "lg"]);
+  assert.deepEqual(result.primitives, ["@base-ui/react/button"]);
 });
 
-test('detects portal dependencies and tokens', () => {
+test("detects portal dependencies and tokens", () => {
   const result = scanComponent(
-    'popover.tsx',
+    "popover.tsx",
     `
       export function Popover() {
         return <Portal
@@ -37,30 +37,36 @@ test('detects portal dependencies and tokens', () => {
     `,
   );
 
-  assert.deepEqual(result.portalCalls, ['getX3PortalContainer']);
-  assert.ok(result.tokens.includes('--popover'));
+  assert.deepEqual(result.portalCalls, ["getX3PortalContainer"]);
+  assert.ok(result.tokens.includes("--popover"));
 });
 
-test('ignores formatting in AST fingerprint', () => {
-  const first = scanComponent('a.tsx', 'export function A(){return <div/>;}');
+test("ignores formatting in AST fingerprint", () => {
+  const first = scanComponent("a.tsx", "export function A(){return <div/>;}");
 
-  const second = scanComponent('a.tsx', 'export function A() { return <div />; }');
+  const second = scanComponent(
+    "a.tsx",
+    "export function A() { return <div />; }",
+  );
 
   assert.equal(first.astHash, second.astHash);
   assert.notEqual(first.sourceHash, second.sourceHash);
 });
 
-test('detects changed component behavior', () => {
-  const first = scanComponent('a.tsx', 'export function A(){return <div hidden/>;}');
+test("detects changed component behavior", () => {
+  const first = scanComponent(
+    "a.tsx",
+    "export function A(){return <div hidden/>;}",
+  );
 
-  const second = scanComponent('a.tsx', 'export function A(){return <div/>;}');
+  const second = scanComponent("a.tsx", "export function A(){return <div/>;}");
 
   assert.notEqual(first.astHash, second.astHash);
 });
 
-test('preserves named exports and declaration exports', () => {
+test("preserves named exports and declaration exports", () => {
   const result = scanComponent(
-    'dialog.tsx',
+    "dialog.tsx",
     `
       import * as Dialog from "@radix-ui/react-dialog";
       const DialogRoot = Dialog.Root;
@@ -69,14 +75,14 @@ test('preserves named exports and declaration exports', () => {
     `,
   );
 
-  assert.deepEqual(result.exports, ['DialogTitle', 'Root']);
+  assert.deepEqual(result.exports, ["DialogTitle", "Root"]);
 
-  assert.deepEqual(result.primitives, ['@radix-ui/react-dialog']);
+  assert.deepEqual(result.primitives, ["@radix-ui/react-dialog"]);
 });
 
-test('extracts renamed destructured props', () => {
+test("extracts renamed destructured props", () => {
   const result = scanComponent(
-    'button.tsx',
+    "button.tsx",
     `
       export function Button({
         disabled: isDisabled,
@@ -87,5 +93,5 @@ test('extracts renamed destructured props', () => {
     `,
   );
 
-  assert.deepEqual(result.props, ['disabled', 'variant']);
+  assert.deepEqual(result.props, ["disabled", "variant"]);
 });

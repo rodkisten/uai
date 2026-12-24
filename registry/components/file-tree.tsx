@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect, type ReactNode } from 'react';
+import { useState, useRef, useEffect, type ReactNode } from "react";
 import {
   ChevronRight,
   ChevronDown,
@@ -7,10 +7,10 @@ import {
   File,
   FileCode,
   FileJson,
-} from 'lucide-react';
-import { filterTree, type FileTreeNode } from './file-tree-core';
-export type { FileTreeNode, FileTreeEntry } from './file-tree-core';
-export { buildTree, filterTree } from './file-tree-core';
+} from "lucide-react";
+import { filterTree, type FileTreeNode } from "./file-tree-core";
+export type { FileTreeNode, FileTreeEntry } from "./file-tree-core";
+export { buildTree, filterTree } from "./file-tree-core";
 export interface FileTreeProps {
   nodes: FileTreeNode[];
   selected?: ReadonlySet<string>;
@@ -25,15 +25,17 @@ export interface FileTreeProps {
 export function FileTree(props: FileTreeProps) {
   return (
     <div role="group" aria-label="Files" className="min-w-0">
-      {filterTree(props.nodes, props.query ?? '').map((node) => (
+      {filterTree(props.nodes, props.query ?? "").map((node) => (
         <Row key={node.path} {...props} node={node} depth={0} />
       ))}
     </div>
   );
 }
 
-function isInitiallyExpanded(current: FileTreeProps['current'], path: string) {
-  return Boolean(current && (current === path || current.startsWith(path + '/')));
+function isInitiallyExpanded(current: FileTreeProps["current"], path: string) {
+  return Boolean(
+    current && (current === path || current.startsWith(path + "/")),
+  );
 }
 
 function resolveFileTreeIcon(node: FileTreeNode, open: boolean) {
@@ -48,19 +50,31 @@ function resolveFileTreeIcon(node: FileTreeNode, open: boolean) {
         : File;
 }
 
-function Row({ node, depth, ...props }: FileTreeProps & { node: FileTreeNode; depth: number }) {
-  const [expanded, setExpanded] = useState(isInitiallyExpanded(props.current, node.path));
+function Row({
+  node,
+  depth,
+  ...props
+}: FileTreeProps & { node: FileTreeNode; depth: number }) {
+  const [expanded, setExpanded] = useState(
+    isInitiallyExpanded(props.current, node.path),
+  );
   const [loaded, setLoaded] = useState<FileTreeNode[] | null>(null);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState("");
   const pending = useRef(false);
   const children = loaded ?? node.children;
   const open = expanded || Boolean(props.query?.trim() && children.length);
   const load = async () => {
-    if (pending.current || loaded !== null || node.children.length || !props.loadFolder) return;
+    if (
+      pending.current ||
+      loaded !== null ||
+      node.children.length ||
+      !props.loadFolder
+    )
+      return;
     pending.current = true;
     setBusy(true);
-    setError('');
+    setError("");
     try {
       setLoaded(await props.loadFolder(node));
     } catch (e) {
@@ -71,7 +85,8 @@ function Row({ node, depth, ...props }: FileTreeProps & { node: FileTreeNode; de
     }
   };
   useEffect(() => {
-    if (expanded && node.folder && node.sha && !node.children.length) void load();
+    if (expanded && node.folder && node.sha && !node.children.length)
+      void load();
   }, [expanded, node.path, node.sha]);
   const Icon = resolveFileTreeIcon(node, open);
   const link = props.href?.(node);
@@ -87,13 +102,13 @@ function Row({ node, depth, ...props }: FileTreeProps & { node: FileTreeNode; de
         )}
         {error && (
           <div role="alert" className="pl-8 text-xs text-destructive">
-            {error}{' '}
+            {error}{" "}
             <button type="button" onClick={() => void load()}>
               Retry
             </button>
           </div>
         )}
-        {filterTree(children, props.query ?? '').map((child) => (
+        {filterTree(children, props.query ?? "").map((child) => (
           <Row key={child.path} {...props} node={child} depth={depth + 1} />
         ))}
       </div>
@@ -109,7 +124,7 @@ function Row({ node, depth, ...props }: FileTreeProps & { node: FileTreeNode; de
           <button
             type="button"
             aria-expanded={open}
-            aria-label={(open ? 'Collapse ' : 'Expand ') + node.name}
+            aria-label={(open ? "Collapse " : "Expand ") + node.name}
             className="shrink-0 rounded p-1 focus-visible:ring-2 focus-visible:ring-ring"
             onClick={() => setExpanded(!expanded)}
           >
@@ -121,12 +136,16 @@ function Row({ node, depth, ...props }: FileTreeProps & { node: FileTreeNode; de
         {!node.folder && props.onSelect && (
           <input
             type="checkbox"
-            aria-label={'Select ' + node.path}
+            aria-label={"Select " + node.path}
             checked={props.selected?.has(node.path) ?? false}
             onChange={() => props.onSelect?.(node.path)}
           />
         )}
-        <Icon size={16} className="shrink-0 text-muted-foreground" aria-hidden />
+        <Icon
+          size={16}
+          className="shrink-0 text-muted-foreground"
+          aria-hidden
+        />
         {link ? (
           <a
             className="min-w-0 flex-1 truncate text-foreground hover:underline"
@@ -140,12 +159,14 @@ function Row({ node, depth, ...props }: FileTreeProps & { node: FileTreeNode; de
             type="button"
             className="min-w-0 flex-1 truncate text-left"
             title={node.path}
-            onClick={() => (node.folder ? setExpanded(!expanded) : props.onOpen?.(node))}
+            onClick={() =>
+              node.folder ? setExpanded(!expanded) : props.onOpen?.(node)
+            }
           >
             {node.name}
           </button>
         )}
-        {typeof node.size === 'number' && !node.folder && (
+        {typeof node.size === "number" && !node.folder && (
           <span className="shrink-0 text-xs text-muted-foreground">
             {(node.size / 1024).toFixed(1)} KB
           </span>

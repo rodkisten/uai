@@ -1,27 +1,27 @@
-import { useId } from 'react';
-import * as Switch from '@radix-ui/react-switch';
-import * as Checkbox from '@radix-ui/react-checkbox';
-import { Input } from '@/components/ui/input';
+import { useId } from "react";
+import * as Switch from "@radix-ui/react-switch";
+import * as Checkbox from "@radix-ui/react-checkbox";
+import { Input } from "@/components/ui/input";
 
 export type SchemaField = {
   id: string;
   label: string;
   description?: string;
   type:
-    | 'string'
-    | 'number'
-    | 'boolean'
-    | 'choice'
-    | 'environment'
-    | 'switch'
-    | 'checkbox'
-    | 'range'
-    | 'textarea'
-    | 'email'
-    | 'password'
-    | 'search'
-    | 'url'
-    | 'tel';
+    | "string"
+    | "number"
+    | "boolean"
+    | "choice"
+    | "environment"
+    | "switch"
+    | "checkbox"
+    | "range"
+    | "textarea"
+    | "email"
+    | "password"
+    | "search"
+    | "url"
+    | "tel";
   placeholder?: string;
   min?: number;
   max?: number;
@@ -31,11 +31,15 @@ export type SchemaField = {
   options?: readonly (string | { label: string; value: string })[];
 };
 
-function describeSchemaField(field: SchemaField, id: string, error: string | undefined) {
+function describeSchemaField(
+  field: SchemaField,
+  id: string,
+  error: string | undefined,
+) {
   return (
-    [field.description ? id + '-description' : '', error ? id + '-error' : '']
+    [field.description ? id + "-description" : "", error ? id + "-error" : ""]
       .filter(Boolean)
-      .join(' ') || undefined
+      .join(" ") || undefined
   );
 }
 
@@ -56,43 +60,52 @@ export function SchemaForm({
   return (
     <fieldset disabled={disabled} className="grid min-w-0 gap-3">
       {fields.map((field, index) => {
-        const id = prefix + '-' + index;
-        const value = values[field.id] ?? field.defaultValue ?? '';
-        const options = field.type === 'boolean' ? ['true', 'false'] : field.options;
+        const id = prefix + "-" + index;
+        const value = values[field.id] ?? field.defaultValue ?? "";
+        const options =
+          field.type === "boolean" ? ["true", "false"] : field.options;
         const error = errors[field.id];
         const describedBy = describeSchemaField(field, id, error);
-        const control = { id, disabled, 'aria-invalid': !!error, 'aria-describedby': describedBy };
+        const control = {
+          id,
+          disabled,
+          "aria-invalid": !!error,
+          "aria-describedby": describedBy,
+        };
         return (
           <div key={field.id} className="grid min-w-0 gap-1.5">
             <label htmlFor={id} className="text-sm font-medium">
               {field.label}
-              {field.required ? ' *' : ''}
+              {field.required ? " *" : ""}
             </label>
             {field.description && (
-              <p id={id + '-description'} className="text-xs text-muted-foreground">
+              <p
+                id={id + "-description"}
+                className="text-xs text-muted-foreground"
+              >
                 {field.description}
               </p>
             )}
-            {field.type === 'switch' ? (
+            {field.type === "switch" ? (
               <Switch.Root
                 {...control}
-                checked={value === 'true'}
+                checked={value === "true"}
                 onCheckedChange={(v) => onChange(field.id, String(v))}
                 className="h-6 w-11 rounded-full bg-input focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50 data-[state=checked]:bg-primary"
               >
                 <Switch.Thumb className="block size-5 translate-x-0.5 rounded-full bg-background transition-transform data-[state=checked]:translate-x-[22px]" />
               </Switch.Root>
-            ) : field.type === 'checkbox' ? (
+            ) : field.type === "checkbox" ? (
               <Checkbox.Root
                 {...control}
                 required={field.required}
-                checked={value === 'true'}
+                checked={value === "true"}
                 onCheckedChange={(v) => onChange(field.id, String(v === true))}
                 className="grid size-5 place-items-center rounded border border-input focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
               >
                 <Checkbox.Indicator>✓</Checkbox.Indicator>
               </Checkbox.Root>
-            ) : field.type === 'textarea' ? (
+            ) : field.type === "textarea" ? (
               <textarea
                 {...control}
                 required={field.required}
@@ -104,7 +117,7 @@ export function SchemaForm({
                 onChange={(e) => onChange(field.id, e.target.value)}
                 className="min-h-20 min-w-0 rounded-md border border-input bg-background p-2 text-base"
               />
-            ) : field.type === 'range' ? (
+            ) : field.type === "range" ? (
               <div className="flex items-center gap-2">
                 <input
                   {...control}
@@ -130,10 +143,13 @@ export function SchemaForm({
                 onChange={(e) => onChange(field.id, e.target.value)}
                 className="min-w-0 rounded-md border border-input bg-background px-3 py-2 text-base"
               >
-                <option value="">{field.placeholder ?? 'Select'}</option>
+                <option value="">{field.placeholder ?? "Select"}</option>
                 {options.map((option, i) => (
-                  <option key={i} value={typeof option === 'string' ? option : option.value}>
-                    {typeof option === 'string' ? option : option.label}
+                  <option
+                    key={i}
+                    value={typeof option === "string" ? option : option.value}
+                  >
+                    {typeof option === "string" ? option : option.label}
                   </option>
                 ))}
               </select>
@@ -141,16 +157,25 @@ export function SchemaForm({
               <Input
                 id={id}
                 type={
-                  ['number', 'email', 'password', 'search', 'url', 'tel'].includes(field.type)
+                  [
+                    "number",
+                    "email",
+                    "password",
+                    "search",
+                    "url",
+                    "tel",
+                  ].includes(field.type)
                     ? field.type
-                    : 'text'
+                    : "text"
                 }
                 placeholder={field.placeholder}
                 min={field.min}
                 max={field.max}
                 autoCorrect="off"
                 spellCheck={false}
-                step={field.type === 'number' ? (field.step ?? 'any') : undefined}
+                step={
+                  field.type === "number" ? (field.step ?? "any") : undefined
+                }
                 required={field.required}
                 value={value}
                 aria-invalid={!!error}
@@ -161,7 +186,11 @@ export function SchemaForm({
               />
             )}
             {error && (
-              <p id={id + '-error'} role="alert" className="text-xs text-destructive">
+              <p
+                id={id + "-error"}
+                role="alert"
+                className="text-xs text-destructive"
+              >
                 {error}
               </p>
             )}

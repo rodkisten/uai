@@ -1,1 +1,1 @@
-export { default } from './tooling/eslint-compat/eslint.config.mjs';
+export { default } from "./tooling/eslint-compat/eslint.config.mjs";
