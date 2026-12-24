@@ -19,7 +19,8 @@
     "./loader": "./src/loader.ts",
     "./r2-storage": "./src/r2-storage.ts",
     "./distribution": "./src/distribution.ts",
-    "./diff": "./src/diff.ts"
+    "./diff": "./src/diff.ts",
+    "./editor-bridge": "./src/editor-bridge.ts"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
