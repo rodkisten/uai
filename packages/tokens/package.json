@@ -12,7 +12,11 @@
     "./contract": "./src/contract.ts",
     "./compiler": "./src/compiler.ts",
     "./runtime": "./src/runtime.ts",
-    "./presets": "./src/presets.ts"
+    "./presets": "./src/presets.ts",
+    "./tweakcn": "./src/tweakcn.ts",
+    "./publication": "./src/publication.ts",
+    "./publisher": "./src/publisher.ts",
+    "./loader": "./src/loader.ts"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
