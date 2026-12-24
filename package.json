@@ -39,7 +39,10 @@
     "ui:stories:check": "node tooling/component-intelligence/generate.mjs --check",
     "ui:stories:test": "pnpm --filter @rodkisten/uai-story-generator test",
     "ui:contracts": "node tooling/component-intelligence/contracts.mjs",
-    "ui:contracts:check": "node tooling/component-intelligence/contracts.mjs --check"
+    "ui:contracts:check": "node tooling/component-intelligence/contracts.mjs --check",
+    "upstream:test": "node --test tooling/upstream-sync/*.test.mjs",
+    "upstream:snapshot": "node tooling/upstream-sync/snapshots.mjs",
+    "upstream:plan": "node tooling/upstream-sync/plan.mjs"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "latest",

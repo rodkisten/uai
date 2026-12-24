@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "automaticApply": false,
+    "requireVerifiedBase": true,
+    "requireTypecheck": true,
+    "requireTests": true,
+    "requireReviewForStructuralConflicts": true
+  },
+  "sources": {
+    "shadcn": {
+      "repository": "https://github.com/shadcn-ui/ui.git",
+      "strategy": "component-provenance",
+      "status": "mapping-required"
+    },
+    "tweakcn": {
+      "repository": "https://github.com/jnsahaj/tweakcn.git",
+      "strategy": "git-fork",
+      "status": "verification-required"
+    }
+  }
+}
