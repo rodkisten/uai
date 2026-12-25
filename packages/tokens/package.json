@@ -1,7 +1,7 @@
 {
   "name": "@rodkisten/uai-tokens",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "sideEffects": [
     "**/*.css"
@@ -23,6 +23,15 @@
     "./editor-bridge": "./src/editor-bridge.ts"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com/"
-  }
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rodkisten/uai.git",
+    "directory": "packages/tokens"
+  },
+  "files": [
+    "src"
+  ]
 }
