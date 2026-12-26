@@ -31,6 +31,7 @@ export const colorTokens = [
   "sidebar-accent-foreground",
   "sidebar-border",
   "sidebar-ring",
+  "shadow-color",
 ] as const;
 
 export const dimensionTokens = [
@@ -38,9 +39,32 @@ export const dimensionTokens = [
   "uai-control-height",
   "uai-control-padding",
   "uai-surface-padding",
+  "spacing",
+  "shadow-blur",
 ] as const;
 
-export const tokenNames = [...colorTokens, ...dimensionTokens] as const;
+export const typographyTokens = [
+  "font-sans",
+  "font-serif",
+  "font-mono",
+] as const;
+
+export const signedDimensionTokens = [
+  "tracking-normal",
+  "shadow-offset-x",
+  "shadow-offset-y",
+  "shadow-spread",
+] as const;
+
+export const scalarTokens = ["shadow-opacity"] as const;
+
+export const tokenNames = [
+  ...colorTokens,
+  ...dimensionTokens,
+  ...typographyTokens,
+  ...signedDimensionTokens,
+  ...scalarTokens,
+] as const;
 
 export const consumers = [
   "mosaico",
@@ -74,10 +98,30 @@ const knownTokens = new Set<string>(tokenNames);
 
 const dimensions = new Set<string>(dimensionTokens);
 
+const typography = new Set<string>(typographyTokens);
+const signedDimensions = new Set<string>(signedDimensionTokens);
+
 const safeColor =
   /^(?:#[\da-f]{3,8}|(?:oklch|oklab|rgb|rgba|hsl|hsla)\([\d.,%+\-/\s]+\)|transparent|currentColor)$/i;
 
 const safeDimension = /^(?:0|(?:\d+(?:\.\d+)?|\.\d+)(?:px|rem|em))$/;
+
+const safeSignedDimension = /^(?:0|-?(?:\d+(?:\.\d+)?|\.\d+)(?:px|rem|em))$/;
+
+const safeScalar = /^(?:\d+(?:\.\d+)?|\.\d+)$/;
+
+const safeFontFamily =
+  /^(?:"[\p{L}\p{N} _-]+"|'[\p{L}\p{N} _-]+'|[\p{L}\p{N} _-]+)$/u;
+
+function validFontStack(value: string): boolean {
+  const families = value.split(",").map((family) => family.trim());
+
+  return (
+    families.length > 0 &&
+    families.length <= 16 &&
+    families.every((family) => safeFontFamily.test(family))
+  );
+}
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -92,9 +136,27 @@ function validToken(name: string, value: unknown): value is string {
     return false;
   }
 
+  const normalized = value.trim();
+
+  if (typography.has(name)) {
+    return validFontStack(normalized);
+  }
+
+  if (signedDimensions.has(name)) {
+    return safeSignedDimension.test(normalized);
+  }
+
+  if (name === "shadow-opacity") {
+    return (
+      safeScalar.test(normalized) &&
+      Number(normalized) >= 0 &&
+      Number(normalized) <= 1
+    );
+  }
+
   const pattern = dimensions.has(name) ? safeDimension : safeColor;
 
-  return pattern.test(value.trim());
+  return pattern.test(normalized);
 }
 
 export function validateTokens(value: unknown): ThemeTokens {

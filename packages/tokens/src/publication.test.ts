@@ -47,7 +47,7 @@ describe("Tweakcn styles import", () => {
     const result = importTweakcnStyles(
       {
         light: {
-          "font-sans": "Inter",
+          "unsupported-example-token": "Inter",
         },
         dark: {},
       },
@@ -56,7 +56,7 @@ describe("Tweakcn styles import", () => {
 
     expect(result.issues).toContainEqual({
       mode: "light",
-      token: "font-sans",
+      token: "unsupported-example-token",
       reason: "unsupported",
     });
   });

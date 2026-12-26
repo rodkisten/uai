@@ -109,3 +109,41 @@ test("boolean variants use boolean JSX properties", () => {
   assert(output.includes("active={true}"));
   assert(output.includes("active={false}"));
 });
+
+test("supports variant-specific accessible icon fixtures", () => {
+  const entry = {
+    name: "button",
+    components: ["Button"],
+    variants: {
+      size: ["default", "icon", "icon-sm"],
+    },
+  };
+
+  const icon = {
+    props: 'aria-label="Search"',
+    children: '<SearchIcon aria-hidden="true" />',
+  };
+
+  const output = generateStory(entry, {
+    ...fixture,
+    imports: ['import { SearchIcon } from "lucide-react";'],
+    variantOverrides: {
+      size: {
+        icon,
+        "icon-sm": icon,
+      },
+    },
+  });
+
+  assert(output.includes("import { SearchIcon }"));
+  assert(output.includes('size={"default"}>Preview</Button>'));
+
+  for (const size of ["icon", "icon-sm"]) {
+    assert(
+      output.includes(
+        `aria-label="Search" size={${JSON.stringify(size)}}>` +
+          '<SearchIcon aria-hidden="true" /></Button>',
+      ),
+    );
+  }
+});

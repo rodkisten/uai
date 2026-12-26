@@ -1,6 +1,12 @@
 "use client";
 
-import { createContext, useContext, useMemo, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useMemo,
+  useState,
+  type ReactNode,
+} from "react";
 
 export type UaiDensity = "compact" | "comfortable";
 
@@ -33,6 +39,37 @@ export function UaiProvider({
   );
 
   return <UaiContext.Provider value={value}>{children}</UaiContext.Provider>;
+}
+
+export interface UaiThemeScopeProps {
+  children: ReactNode;
+  mode: "light" | "dark";
+  density?: UaiDensity;
+  className?: string;
+}
+
+export function UaiThemeScope({
+  children,
+  mode,
+  density,
+  className,
+}: UaiThemeScopeProps) {
+  const parent = useUai();
+  const resolvedDensity = density ?? parent.density;
+  const [portal, setPortal] = useState<HTMLDivElement | null>(null);
+
+  return (
+    <div
+      data-uai-theme={mode}
+      data-uai-density={resolvedDensity}
+      className={className}
+    >
+      <UaiProvider density={resolvedDensity} portalContainer={portal}>
+        {portal ? children : null}
+        <div data-uai-portal-root ref={setPortal} />
+      </UaiProvider>
+    </div>
+  );
 }
 
 export function useUai() {

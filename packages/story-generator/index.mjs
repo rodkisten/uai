@@ -57,9 +57,13 @@ function variantValue(value) {
 function renderVariant(component, name, value, fixture) {
   const property = jsxProperty(name, variantValue(value));
 
-  const props = [fixture.props ?? "", property].filter(Boolean).join(" ");
+  const override = fixture.variantOverrides?.[name]?.[value];
 
-  const children = fixture.children ?? "";
+  const props = [fixture.props ?? "", override?.props ?? "", property]
+    .filter(Boolean)
+    .join(" ");
+
+  const children = override?.children ?? fixture.children ?? "";
 
   return `<${component} ${props}>` + children + `</${component}>`;
 }
@@ -103,6 +107,7 @@ export function generateStory(entry, fixture) {
   return [
     generatedHeader,
     `import { ${component} } from "./${entry.name}";`,
+    ...(fixture.imports ?? []),
     "",
     "export const VariantMatrix = () => (",
     '<div className="grid gap-6">',

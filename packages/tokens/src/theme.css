@@ -46,6 +46,11 @@
   --border: oklch(0.29 0 0);
   --input: var(--border);
   --ring: oklch(0.6 0 0);
+  --card-foreground: var(--foreground);
+  --popover-foreground: var(--foreground);
+  --secondary-foreground: var(--foreground);
+  --accent-foreground: var(--foreground);
+  --destructive-foreground: oklch(0.985 0 0);
 }
 
 [data-uai-density="compact"] {

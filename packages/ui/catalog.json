@@ -260,8 +260,8 @@
     },
     {
       "filename": "checkbox.tsx",
-      "sourceHash": "cdd558134d5ea84e3855743600499a3e9efcda93fcc1aa58d087720d87de1795",
-      "astHash": "5fd0a08c7f16bee278b5ec276a90dc0b9b0c54bc018dad5377e0d6aac4839152",
+      "sourceHash": "e14bfabcc6e7947043059df9a772ef477528b5711bb3dfaa1a4bc746da663651",
+      "astHash": "cfdfcb0beea555e7ad056f2ce24610ef9526262da68dbe98569876bfbccc5b04",
       "imports": [
         "@base-ui/react/checkbox",
         "cn",
@@ -1472,8 +1472,8 @@
     },
     {
       "filename": "switch.tsx",
-      "sourceHash": "0c7ff050608bc75f3bfdbc47ca88d32c1bb1179dc633635c2a1f251060368a1c",
-      "astHash": "5f33401cc06b0cf86d35dbbb9a61fa28474f9b3d11e4cffaa0b49dc8b21c5c39",
+      "sourceHash": "0e58dbd46acd9766e1c9ceb7e9350367113f01cddf6139041731b1750ad2ae03",
+      "astHash": "48c08cede29dc5e509e596be4bb596d6a10324dcfe7d412d1e8f867e97570509",
       "imports": [
         "@base-ui/react/switch",
         "cn"

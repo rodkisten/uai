@@ -1,3 +1,4 @@
+import { deriveShadowTokens } from "./shadows";
 import {
   validateTheme,
   validateTokens,
@@ -9,7 +10,10 @@ import {
 export function compileDeclarations(tokens: ThemeTokens): string {
   const valid = validateTokens(tokens);
 
-  return Object.entries(valid)
+  return Object.entries({
+    ...valid,
+    ...deriveShadowTokens(valid),
+  })
     .sort(([left], [right]) => left.localeCompare(right))
     .map(([name, value]) => `--${name}: ${value.trim()};`)
     .join("\n");

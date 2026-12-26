@@ -1,3 +1,4 @@
+import { UaiProvider } from "@rodkisten/uai-ui/provider";
 import { useEffect, useMemo, useState } from "react";
 
 import {
@@ -91,6 +92,8 @@ export function ThemeStudio() {
   const [radius, setRadius] = useState(10);
 
   const [target, setTarget] = useState<HTMLDivElement | null>(null);
+
+  const [portal, setPortal] = useState<HTMLDivElement | null>(null);
 
   const theme = useMemo(() => {
     const preset = createConsumerTheme(consumer);
@@ -208,7 +211,10 @@ export function ThemeStudio() {
           ref={setTarget}
           className="rounded-xl border border-border bg-background p-4 text-foreground"
         >
-          <ComponentPreview />
+          <UaiProvider portalContainer={portal}>
+            {portal ? <ComponentPreview /> : null}
+            <div data-uai-portal-root ref={setPortal} />
+          </UaiProvider>
         </div>
 
         <details className="rounded-xl border border-border p-3">

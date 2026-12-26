@@ -1,3 +1,4 @@
+import { UaiProvider } from "@rodkisten/uai-ui/provider";
 import { useEffect, useRef, useState } from "react";
 import {
   Button,
@@ -29,6 +30,8 @@ const distribution = "https://themes.migos.club";
 function Preview({ theme, mode }: { theme: ThemeDocument; mode: ThemeMode }) {
   const target = useRef<HTMLDivElement>(null);
 
+  const [portal, setPortal] = useState<HTMLDivElement | null>(null);
+
   useEffect(() => {
     if (!target.current) return;
 
@@ -42,26 +45,34 @@ function Preview({ theme, mode }: { theme: ThemeDocument; mode: ThemeMode }) {
       ref={target}
       className="rounded-xl border bg-background p-5 text-foreground"
     >
-      <Card>
-        <CardContent className="grid gap-4 p-4">
-          <div className="flex items-center justify-between">
-            <Badge>{theme.consumer}</Badge>
-            <Switch defaultChecked />
-          </div>
+      <UaiProvider portalContainer={portal}>
+        {portal ? (
+          <Card>
+            <CardContent className="grid gap-4 p-4">
+              <div className="flex items-center justify-between">
+                <Badge>{theme.consumer}</Badge>
+                <Switch defaultChecked />
+              </div>
 
-          <Input aria-label="Preview input" placeholder="Search components" />
+              <Input
+                aria-label="Preview input"
+                placeholder="Search components"
+              />
 
-          <Separator />
+              <Separator />
 
-          <div className="flex flex-wrap gap-2">
-            <Button>Primary</Button>
-            <Button variant="secondary">Secondary</Button>
-            <Button variant="outline">Outline</Button>
-            <Button variant="destructive">Destructive</Button>
-            <Button variant="ghost">Ghost</Button>
-          </div>
-        </CardContent>
-      </Card>
+              <div className="flex flex-wrap gap-2">
+                <Button>Primary</Button>
+                <Button variant="secondary">Secondary</Button>
+                <Button variant="outline">Outline</Button>
+                <Button variant="destructive">Destructive</Button>
+                <Button variant="ghost">Ghost</Button>
+              </div>
+            </CardContent>
+          </Card>
+        ) : null}
+        <div data-uai-portal-root ref={setPortal} />
+      </UaiProvider>
     </div>
   );
 }

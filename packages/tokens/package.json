@@ -1,7 +1,15 @@
 {
   "name": "@rodkisten/uai-tokens",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rodkisten/uai.git",
+    "directory": "packages/tokens"
+  },
+  "files": [
+    "src"
+  ],
   "type": "module",
   "sideEffects": [
     "**/*.css"
@@ -20,18 +28,12 @@
     "./r2-storage": "./src/r2-storage.ts",
     "./distribution": "./src/distribution.ts",
     "./diff": "./src/diff.ts",
-    "./editor-bridge": "./src/editor-bridge.ts"
+    "./editor-bridge": "./src/editor-bridge.ts",
+    "./editor-projection": "./src/editor-projection.ts",
+    "./shadows": "./src/shadows.ts"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com",
-    "access": "restricted"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/rodkisten/uai.git",
-    "directory": "packages/tokens"
-  },
-  "files": [
-    "src"
-  ]
+    "access": "restricted",
+    "registry": "https://npm.pkg.github.com/"
+  }
 }

@@ -1,3 +1,4 @@
+import { deriveShadowTokens } from "./shadows";
 import {
   validateTheme,
   type ThemeDocument,
@@ -107,7 +108,10 @@ export function mountTheme(
 
     element.setAttribute("data-uai-theme", mode);
 
-    for (const [name, value] of Object.entries(theme.styles[mode])) {
+    for (const [name, value] of Object.entries({
+      ...theme.styles[mode],
+      ...deriveShadowTokens(theme.styles[mode]),
+    })) {
       const property = `--${name}`;
 
       previous.set(property, {

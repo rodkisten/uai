@@ -1,6 +1,7 @@
 @import "@rodkisten/uai-tokens/theme.css";
 
 @source "./components";
+@source "./examples";
 
 @theme inline {
   --color-background: var(--background);
