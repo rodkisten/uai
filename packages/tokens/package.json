@@ -30,7 +30,8 @@
     "./diff": "./src/diff.ts",
     "./editor-bridge": "./src/editor-bridge.ts",
     "./editor-projection": "./src/editor-projection.ts",
-    "./shadows": "./src/shadows.ts"
+    "./shadows": "./src/shadows.ts",
+    "./live-theme": "./src/live-theme.ts"
   },
   "publishConfig": {
     "access": "restricted",
