@@ -31,7 +31,8 @@ describe("expanded theme contract", () => {
     const theme = createConsumerTheme("x3");
 
     expect(validateTheme(theme)).toEqual(theme);
-    expect(tokenNames).toHaveLength(47);
+    expect(tokenNames).toHaveLength(55);
+    expect(new Set(tokenNames).size).toBe(tokenNames.length);
   });
 
   it("round trips typography and shadows", () => {

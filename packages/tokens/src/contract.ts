@@ -1,4 +1,10 @@
+import {
+  componentColorTokens,
+  componentDimensionTokens,
+} from "./component-tokens";
+
 export const colorTokens = [
+  ...componentColorTokens,
   "background",
   "foreground",
   "card",
@@ -35,6 +41,7 @@ export const colorTokens = [
 ] as const;
 
 export const dimensionTokens = [
+  ...componentDimensionTokens,
   "radius",
   "uai-control-height",
   "uai-control-padding",
